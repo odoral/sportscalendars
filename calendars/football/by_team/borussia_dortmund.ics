@@ -16,19 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261127T023009Z
-DTSTART:20261129T183000Z
-DTEND:20261129T203000Z
-SUMMARY:Bundesliga - Borussia Dortmund - Bayer Leverkusen
-UID:a682f9b1-fdb3-3115-a576-f1dcb23f87f6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 5</li>\n<li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M+
-  Vamos</li>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 5\n- PPV: M+ Liga de Camp
- eones\n- PPV: M+ Vamos\n- PPV: Orange Fútbol 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T023009Z
+DTSTAMP:20261130T044654Z
 DTSTART:20261206T143000Z
 DTEND:20261206T163000Z
 SUMMARY:Bundesliga - Schalke 04 - Borussia Dortmund
@@ -36,5 +24,14 @@ UID:043fb3df-d120-3afb-a6e5-9ba5aae716f7
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
  y></html>
 DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T044654Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Champions League - Borussia Dortmund - Inter de Milan
+UID:69ca1f8c-1fd0-31a3-9266-3f00c3c7a8eb
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+DESCRIPTION:
 END:VEVENT
 END:VCALENDAR

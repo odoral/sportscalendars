@@ -16,19 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261127T023016Z
-DTSTART:20261129T111500Z
-DTEND:20261129T131500Z
-SUMMARY:Liga Femenina Endesa - Casademont Zaragoza - C.B. Jairis
-UID:cfb13afd-7a75-3771-8ae1-f75a9bbe43ff
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>Open: Aragón TV</li>\n<li>Open: Siroko TV</li>\n<li>PPV: M+ Balonces
- to</li></ul></body></html>
-DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- Open: Siroko TV\n- 
- PPV: M+ Baloncesto
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T023016Z
+DTSTAMP:20261130T044659Z
 DTSTART:20261206T110000Z
 DTEND:20261206T130000Z
 SUMMARY:Liga Femenina Endesa - C.B. Jairis - Ensino Lugo
@@ -36,5 +24,15 @@ UID:e904db53-2949-3229-9e48-4de811176fa3
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
  ></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T044659Z
+DTSTART:20261209T193000Z
+DTEND:20261209T213000Z
+SUMMARY:Liga Femenina Endesa - C.B. Jairis - CAB Estepona
+UID:058e352d-1016-335d-9880-bbbd4272e26a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
+ i>Open: Teledeporte</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR
