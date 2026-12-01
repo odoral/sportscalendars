@@ -16,15 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261130T203522Z
+DTSTAMP:20261201T123650Z
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z
 SUMMARY:Copa del Rey - Amorebieta - Osasuna
 UID:37915d84-a8c4-393c-8c3e-189c28dcfe4a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: LaLiga TV Multi 3</
- li>\n<li>PPV: M+ LaLiga 2</li>\n<li>PPV: Movistar+</li></ul></body></htm
- l>
-DESCRIPTION:- PPV: LaLiga TV Multi 3\n- PPV: M+ LaLiga 2\n- PPV: Movistar
- +
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
+ <li>Open: rtve Play</li>\n<li>PPV: M+ LaLiga 2</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: M+ LaLiga 2
 END:VEVENT
 END:VCALENDAR
