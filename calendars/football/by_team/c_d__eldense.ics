@@ -16,23 +16,25 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261129T124433Z
+DTSTAMP:20261202T131939Z
 DTSTART:20261202T190000Z
 DTEND:20261202T210000Z
 SUMMARY:Copa del Rey - C.D. Eldense - Tenerife
 UID:93ec5280-590f-352b-b694-39001c4f9b99
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV Canaria</li></u
- l></body></html>
-DESCRIPTION:- Open: TV Canaria
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li>\n<li
+ >Open: TV Canaria</li></ul></body></html>
+DESCRIPTION:- Open: Esport 3\n- Open: TV Canaria
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261129T124433Z
+DTSTAMP:20261202T131939Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Liga Hypermotion - Tenerife - C.D. Eldense
 UID:697ba47c-b52a-345d-8c84-5e9d49cf739f
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
+ ulti 2
 END:VEVENT
 END:VCALENDAR

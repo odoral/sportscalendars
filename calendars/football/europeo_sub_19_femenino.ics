@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20260306T231828Z
+LAST-MODIFIED:20261009T235635Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,13 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20260708T062009Z
-DTSTART:20260710T160000Z
-DTEND:20260710T180000Z
-SUMMARY:Europeo Sub-19 Femenino - Alemania - España
-UID:6bef0c4d-3c5b-4dbe-87a1-4ceef01ca75d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
+DTSTAMP:20261202T131939Z
+DTSTART:20261203T083000Z
+DTEND:20261203T103000Z
+SUMMARY:Europeo Sub-19 Femenino - Gales - España
+UID:9b67f205-2e21-3ece-9ea9-eb8597d569ef
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: SEFutbol Youtube</
+ li></ul></body></html>
+DESCRIPTION:- Open: SEFutbol Youtube
 END:VEVENT
 END:VCALENDAR
