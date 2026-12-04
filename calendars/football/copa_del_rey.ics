@@ -16,33 +16,65 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261114T110138Z
-DTSTART:20261118T180000Z
-DTEND:20261118T200000Z
-SUMMARY:Copa del Rey - Utebo C.F. - Sabadell
-UID:43de9ab1-bd04-3c66-9b94-781fd890643b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>Open: Aragón TV</li></ul></body></html>
-DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T180000Z
+DTEND:20261203T200000Z
+SUMMARY:Copa del Rey - Real Ávila - Getafe
+UID:f89f83ee-e46d-3c4b-8f74-d4862e6fbb2d
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: LaLiga TV Multi 2</
+ li>\n<li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: LaLiga TV Multi 2\n- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261114T110138Z
-DTSTART:20261118T190000Z
-DTEND:20261118T210000Z
-SUMMARY:Copa del Rey - Alcoyano - Mallorca
-UID:36e2df37-a6a2-3c44-a7e3-726ec975a429
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: IB3</li>\n<li>Open
- : À Punt (València)</li></ul></body></html>
-DESCRIPTION:- Open: IB3\n- Open: À Punt (València)
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T180000Z
+DTEND:20261203T200000Z
+SUMMARY:Copa del Rey - C.D. Atlético Paso - Sevilla
+UID:a80daaab-ddfd-32d0-bb31-8a42fa1e2299
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga 2</li>\n<
+ li>PPV: M+ Vamos</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga 2\n- PPV: M+ Vamos
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261114T110138Z
-DTSTART:20261118T190000Z
-DTEND:20261118T210000Z
-SUMMARY:Copa del Rey - Badajoz - Tenerife
-UID:989ffc2f-24a7-3b2e-bbe2-af3e0e694c31
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV Canaria</li></u
- l></body></html>
-DESCRIPTION:- Open: TV Canaria
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Copa del Rey - Real Zaragoza - Burgos C.F.
+UID:aca225b8-28e5-3aa6-8852-8e435f20a90c
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: LaLiga TV Multi 5</
+ li>\n<li>PPV: M+ LaLiga 4</li></ul></body></html>
+DESCRIPTION:- PPV: LaLiga TV Multi 5\n- PPV: M+ LaLiga 4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Copa del Rey - Amorebieta - Osasuna
+UID:37915d84-a8c4-393c-8c3e-189c28dcfe4a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
+ <li>Open: rtve Play</li>\n<li>PPV: LaLiga TV Multi 3</li>\n<li>PPV: M+ L
+ aLiga 2</li>\n<li>PPV: M+ Liga de Campeones 2</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: LaLiga TV Mult
+ i 3\n- PPV: M+ LaLiga 2\n- PPV: M+ Liga de Campeones 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Copa del Rey - Jaén - Valencia
+UID:dcf268ff-822b-33cb-8bec-dde0f708fba9
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
+ </body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T173539Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Copa del Rey - C.D. Coria - Málaga
+UID:f17b3df5-175b-3205-a2ec-5db434632cb4
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: LaLiga TV Multi 4</
+ li>\n<li>PPV: M+ LaLiga 3</li></ul></body></html>
+DESCRIPTION:- PPV: LaLiga TV Multi 4\n- PPV: M+ LaLiga 3
 END:VEVENT
 END:VCALENDAR
