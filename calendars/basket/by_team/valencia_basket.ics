@@ -16,43 +16,73 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261124T193000Z
-DTEND:20261124T213000Z
-SUMMARY:Euroliga - Valencia Basket - Panathinaikos B.C.
-UID:e687ca77-a1a0-3e3e-bd56-b48ce9797ace
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
- /body></html>
-DESCRIPTION:- PPV: M+ Vamos
+DTSTAMP:20261204T130802Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Liga Femenina Endesa - Lointek Gernika - Valencia Basket
+UID:5e5e2413-94a8-38dc-98e4-bb8e10ac2f48
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
+ i>PPV: M+ Baloncesto 2</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261125T170000Z
-DTEND:20261125T190000Z
-SUMMARY:Euroliga Femenina - Carolo Basket - Valencia Basket
-UID:07427972-df17-39d2-950b-8e100ce83479
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: À Punt Mèdia</li><
- /ul></body></html>
-DESCRIPTION:- Open: À Punt Mèdia
+DTSTAMP:20261204T130802Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Liga Endesa - Unicaja Málaga - Valencia Basket
+UID:215da2bc-d088-3118-8400-102a623410d1
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  DAZN Baloncesto</li>\n<li>PPV: Movistar Plus+</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261129T111500Z
-DTEND:20261129T131500Z
-SUMMARY:Liga Femenina Endesa - Valencia Basket - CAB Estepona
-UID:fc7944f0-c3f3-3def-92ff-2685bcde9270
+DTSTAMP:20261204T130802Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:Liga Endesa - Joventut Badalona - Valencia Basket
+UID:882215b3-3ea6-30b7-a196-cf212b672f4e
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
+ y></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:Liga Femenina Endesa - Valencia Basket - IDK Euskotren
+UID:056ff2c2-0f56-3c89-b4e3-5294b9df6731
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
  ></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261202T173000Z
-DTEND:20261202T193000Z
-SUMMARY:Euroliga Femenina - CS Rapid Bucuresti (Fem.) - Valencia Basket
-UID:23b93169-390e-368b-af6c-80eec38f56e1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: À Punt Mèdia</li><
- /ul></body></html>
-DESCRIPTION:- Open: À Punt Mèdia
+DTSTAMP:20261204T130802Z
+DTSTART:20261210T193000Z
+DTEND:20261210T213000Z
+SUMMARY:Euroliga - Valencia Basket - Crvena Zvezda MTS Belgrade
+UID:e85e1554-b246-3421-bc09-fd1f49751a9e
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: M+ Vamos
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:Liga Endesa - Kids&Us Manresa - Valencia Basket
+UID:13f2895b-5292-32d7-ad90-347af0c078f0
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
+ y></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Valencia Basket
+UID:e5a49e99-46a9-3f3a-b856-1cfa92d39e5a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
+ ></body></html>
+DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR

@@ -16,15 +16,25 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261122T034451Z
-DTSTART:20261129T171500Z
-DTEND:20261129T191500Z
-SUMMARY:Primera Federación - Real Avilés - Mirandés
-UID:7d789067-14b2-378c-be06-2864323ecd46
+DTSTAMP:20261204T130756Z
+DTSTART:20261207T171500Z
+DTEND:20261207T191500Z
+SUMMARY:Primera Federación - Mirandés - CD Extremadura
+UID:3caf0fcf-1a62-3ba4-adf1-c05e68991994
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
   FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
  ción</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261212T153000Z
+DTEND:20261212T173000Z
+SUMMARY:Primera Federación - Mirandés - Deportivo Fabril
+UID:ce7c4a43-dc56-30b2-ac8f-6e9262986dd7
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
+ i>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR

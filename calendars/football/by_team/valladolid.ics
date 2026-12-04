@@ -16,11 +16,24 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042147Z
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-SUMMARY:Liga Hypermotion - Valladolid - Real Sociedad B
-UID:f128aa1d-2ca3-3d1b-93e0-f55e20a256d8
+DTSTAMP:20261204T130756Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Liga Hypermotion - Girona - Valladolid
+UID:87daba74-35cc-3e56-8744-d5542865c6b6
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Hypermotion 2</li>\n<li>
+ PPV: LaLiga TV Multi 2</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV H
+ ypermotion 2\n- PPV: LaLiga TV Multi 2\n- PPV: LaLiga TV Multi 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Liga Hypermotion - Valladolid - Tenerife
+UID:368aa383-3bbb-3c19-8169-acdbd0c9231a
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
   LaLiga TV Hypermotion</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion

@@ -16,11 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042147Z
-DTSTART:20261128T174500Z
-DTEND:20261128T194500Z
-SUMMARY:Primera Federación - Real Unión - Arenas Club
-UID:81742dc9-fa30-3596-842f-86779052617a
+DTSTAMP:20261204T130756Z
+DTSTART:20261206T110000Z
+DTEND:20261206T130000Z
+SUMMARY:Primera Federación - Arenas Club - Lugo
+UID:41882fd1-5fd2-3778-9a49-a216e2bec4d0
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
+ i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
+ ulti 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Primera Federación - CD Extremadura - Arenas Club
+UID:efc8ee0e-d8c8-3c24-9fd8-445a8b2a7070
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
  i>PPV: FootballClub TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV

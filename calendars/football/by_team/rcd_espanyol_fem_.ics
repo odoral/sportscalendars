@@ -16,15 +16,25 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261120T012845Z
-DTSTART:20261123T190000Z
-DTEND:20261123T210000Z
-SUMMARY:Liga F - RCD Espanyol Fem. - Valencia Féminas
-UID:a8bad726-b6d6-3d04-ad19-ba79d4ef6a49
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li>\n<li
- >Open: Teledeporte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n<
- li>PPV: DAZN 2</li></ul></body></html>
-DESCRIPTION:- Open: Esport 3\n- Open: Teledeporte\n- Open: rtve Play\n- P
- PV: DAZN\n- PPV: DAZN 2
+DTSTAMP:20261204T130756Z
+DTSTART:20261208T170000Z
+DTEND:20261208T190000Z
+SUMMARY:Liga F - Barcelona Femenino - RCD Espanyol Fem.
+UID:1d0cf457-b9f2-3b8d-865f-637664a795c2
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV3</li>\n<li>Open
+ : Teledeporte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></b
+ ody></html>
+DESCRIPTION:- Open: TV3\n- Open: Teledeporte\n- Open: rtve Play\n- PPV: D
+ AZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Liga F - RCD Espanyol Fem. - Sevilla FC Fem.
+UID:b19e8adf-48dc-3a85-af5a-26d8ca15381a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
+ \n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

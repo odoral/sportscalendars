@@ -16,13 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261128T154500Z
-DTEND:20261128T174500Z
-SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Celta Zorka
-UID:253d461c-bbf9-32d1-a7ca-51591bd71dd2
+DTSTAMP:20261204T130802Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Liga Femenina Endesa - Perfumerías Avenida - Baloncesto Leganés
+UID:f9b0926f-998e-33d0-bb88-a0dea78dbb14
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li>\
+ n<li>PPV: M+ Vamos 2</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Baloncesto\n- PPV: M+ Vamos 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Liga Femenina Endesa - Ensino Lugo - Baloncesto Leganés
+UID:b7a4f8ea-8f94-3e64-b935-bc207562ecef
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
  ></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Movistar Estudiantes
+UID:46f52c24-bdb5-35f8-bc67-af430edf7289
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
+ i>Open: Teledeporte</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

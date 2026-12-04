@@ -16,15 +16,25 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042147Z
-DTSTART:20261128T153000Z
-DTEND:20261128T173000Z
-SUMMARY:Primera Federación - U.D. Logroñés - Barakaldo
-UID:a7e1eb9f-9a0b-3daa-8dbd-740879015453
+DTSTAMP:20261204T130756Z
+DTSTART:20261206T150000Z
+DTEND:20261206T170000Z
+SUMMARY:Primera Federación - Ponferradina - U.D. Logroñés
+UID:71820ab6-108a-3014-92c4-8ff027b7cda8
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
   FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
  ción</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261212T174500Z
+DTEND:20261212T194500Z
+SUMMARY:Primera Federación - C.D. Coria - U.D. Logroñés
+UID:17e8a7ea-a681-3e9c-9a1d-9e8c2934347f
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
+ i>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR

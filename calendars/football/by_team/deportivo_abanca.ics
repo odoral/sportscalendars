@@ -16,15 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261118T122317Z
-DTSTART:20261121T110000Z
-DTEND:20261121T130000Z
-SUMMARY:Liga F - FC Badalona Women - Deportivo Abanca
-UID:fb14752e-4fe4-367c-932f-ef4b0fe9c70a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li>\n<li
- >Open: rtve Play</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li></ul></bo
- dy></html>
-DESCRIPTION:- Open: Esport 3\n- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN
-  2
+DTSTAMP:20261204T130756Z
+DTSTART:20261209T170000Z
+DTEND:20261209T190000Z
+SUMMARY:Liga F - Deportivo Abanca - Real Sociedad F.
+UID:06d8fed2-4b75-3635-bade-df4243bc391b
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
+ <li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+SUMMARY:Liga F - Logroño United - Deportivo Abanca
+UID:e072eab4-5038-371f-bd55-9afd8375e506
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
+ i>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

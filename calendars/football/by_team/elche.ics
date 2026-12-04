@@ -16,25 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261119T044524Z
-DTSTART:20261123T200000Z
-DTEND:20261123T220000Z
-SUMMARY:Liga EA Sports - Levante - Elche
-UID:35fe543b-e406-3452-92e7-5ee57932f25f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+DTSTAMP:20261204T130756Z
+DTSTART:20261206T130000Z
+DTEND:20261206T150000Z
+SUMMARY:Liga EA Sports - Osasuna - Elche
+UID:42df4b2d-d461-3e64-8950-469f8fce418a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li
+ >PPV: M+ LaLiga 2</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga\n- PPV: M+ LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261119T044524Z
-DTSTART:20261128T173000Z
-DTEND:20261128T193000Z
-SUMMARY:Liga EA Sports - Elche - Atlético de Madrid
-UID:fbc4ae20-dc65-370b-b0bf-a46e4899aa15
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li
- >PPV: Movistar Plus+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></ht
- ml>
-DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
-  1
+DTSTAMP:20261204T130756Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:Liga EA Sports - Elche - Sevilla
+UID:b9e6e30b-8f8d-3c8c-9f23-adb8dcecbf40
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
+ </body></html>
+DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 END:VCALENDAR

@@ -16,11 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261122T034451Z
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-SUMMARY:Liga Hypermotion - Valladolid - Real Sociedad B
-UID:f128aa1d-2ca3-3d1b-93e0-f55e20a256d8
+DTSTAMP:20261204T130756Z
+DTSTART:20261205T130000Z
+DTEND:20261205T150000Z
+SUMMARY:Liga Hypermotion - Real Sociedad B - Leganés
+UID:1fc8da65-b75c-3bdb-8f11-0098f8abce9f
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
+ ulti 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Liga Hypermotion - Real Oviedo - Real Sociedad B
+UID:398027b5-b692-38aa-8aa8-15dabfc741a8
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
   LaLiga TV Hypermotion</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion

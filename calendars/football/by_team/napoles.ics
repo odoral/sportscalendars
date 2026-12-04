@@ -16,23 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261122T034451Z
-DTSTART:20261124T200000Z
-DTEND:20261124T220000Z
-SUMMARY:Champions League - Manchester City - Nápoles
-UID:db35bad8-8cf5-3655-a965-ba2dca14fdcd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 5
+DTSTAMP:20261204T130756Z
+DTSTART:20261205T194500Z
+DTEND:20261205T214500Z
+SUMMARY:Serie A Italia - Nápoles - U.S. Lecce
+UID:7bd6b1d2-cd8b-330d-aa0f-a4bd552a8e5a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  LaLiga TV Multi 4</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261122T034451Z
-DTSTART:20261129T140000Z
-DTEND:20261129T160000Z
-SUMMARY:Serie A Italia - Sassuolo - Nápoles
-UID:13b76e44-0a43-3c20-8c0b-82defc5f9aad
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos</li>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos\n- PPV: Orange Fútbol 3
+DTSTAMP:20261204T130756Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - Nápoles - Club Brugge
+UID:3a017775-62e6-3704-afee-1076a5e909ba
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 8</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 8
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T194500Z
+DTEND:20261213T214500Z
+SUMMARY:Serie A Italia - Nápoles - A.C. Milan
+UID:398078b4-38b8-3e86-b307-2b5942dcbc5e
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
+ y></html>
+DESCRIPTION:- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

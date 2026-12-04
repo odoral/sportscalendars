@@ -16,13 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261118T122317Z
-DTSTART:20261122T110000Z
-DTEND:20261122T130000Z
-SUMMARY:Liga F - Real Sociedad F. - Sevilla FC Fem.
-UID:dbed30c8-f5df-308d-a1bb-fc2cafb65f7c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN 2</li>\n<li>PPV: M+ Vamos 2</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 2
+DTSTAMP:20261204T130756Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:Liga F - Sevilla FC Fem. - Granada Fem.
+UID:b270b5b0-2245-32cf-8a68-bd596cf5b343
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
+ i>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130756Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Liga F - RCD Espanyol Fem. - Sevilla FC Fem.
+UID:b19e8adf-48dc-3a85-af5a-26d8ca15381a
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
+ \n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

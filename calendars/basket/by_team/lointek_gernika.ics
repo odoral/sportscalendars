@@ -16,13 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261123T042154Z
-DTSTART:20261128T160000Z
-DTEND:20261128T180000Z
-SUMMARY:Liga Femenina Endesa - Spar Girona - Lointek Gernika
-UID:7636df2c-a35b-3a1d-9eca-d130347e1367
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos 2</li></ul
+DTSTAMP:20261204T130802Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Liga Femenina Endesa - Lointek Gernika - Valencia Basket
+UID:5e5e2413-94a8-38dc-98e4-bb8e10ac2f48
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
+ i>PPV: M+ Baloncesto 2</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Lointek Gernika
+UID:06d238eb-7b40-33df-8d2e-24c3942130eb
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
  ></body></html>
-DESCRIPTION:- PPV: M+ Vamos 2
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T130802Z
+DTSTART:20261213T110000Z
+DTEND:20261213T130000Z
+SUMMARY:Liga Femenina Endesa - Lointek Gernika - CAB Estepona
+UID:bebc7166-094a-3f7c-a94e-1f0df6399c81
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
+ ></body></html>
+DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR
