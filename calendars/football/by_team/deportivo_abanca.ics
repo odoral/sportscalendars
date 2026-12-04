@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261130T044654Z
+DTSTAMP:20261204T100148Z
 DTSTART:20261209T170000Z
 DTEND:20261209T190000Z
 SUMMARY:Liga F - Deportivo Abanca - Real Sociedad F.
@@ -24,5 +24,15 @@ UID:43e595ff-cd06-37e4-b26f-c223e7877aa8
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
  <li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100148Z
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+SUMMARY:Liga F - Logroño United - Deportivo Abanca
+UID:c794bb76-3c2f-356a-9536-6776f97e67d1
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
+ i>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

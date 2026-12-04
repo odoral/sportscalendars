@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261202T131939Z
+DTSTAMP:20261204T100148Z
 DTSTART:20261206T183000Z
 DTEND:20261206T203000Z
 SUMMARY:Primera Federación - U.D. Ibiza - Nàstic Tarragona
@@ -26,5 +26,17 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li>\n<li
   Multi 4</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n
  - PPV: LaLiga TV Multi 4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100148Z
+DTSTART:20261213T193000Z
+DTEND:20261213T213000Z
+SUMMARY:Primera Federación - Hércules - U.D. Ibiza
+UID:fcb65f7e-ac71-374d-ae64-4f779f80c7b1
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
+ ción</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
 END:VEVENT
 END:VCALENDAR

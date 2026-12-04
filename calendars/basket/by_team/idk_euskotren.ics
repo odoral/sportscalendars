@@ -16,23 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261202T131944Z
-DTSTART:20261206T110000Z
-DTEND:20261206T130000Z
+DTSTAMP:20261204T100154Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
 SUMMARY:Liga Femenina Endesa - IDK Euskotren - Kutxabank Araski
-UID:579dfcb7-2093-3166-80b1-84ba1a1884a0
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: ETB1</li>\n<li>Ope
- n: Siroko TV</li>\n<li>PPV: M+ Baloncesto 4</li></ul></body></html>
-DESCRIPTION:- Open: ETB1\n- Open: Siroko TV\n- PPV: M+ Baloncesto 4
+UID:58ce18ad-f6e3-3647-bb21-f5bfce9fc9d8
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
+ i>PPV: M+ Baloncesto 4</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T131944Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
+DTSTAMP:20261204T100154Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
 SUMMARY:Liga Femenina Endesa - Valencia Basket - IDK Euskotren
 UID:bc2942c7-b519-3fd2-bb2c-bbb245f569b4
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
  ></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100154Z
+DTSTART:20261213T110000Z
+DTEND:20261213T130000Z
+SUMMARY:Liga Femenina Endesa - IDK Euskotren - C.B. Jairis
+UID:5b8350c0-19d1-38ae-8095-144a4f3de280
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li><
+ /ul></body></html>
+DESCRIPTION:- PPV: M+ Baloncesto
 END:VEVENT
 END:VCALENDAR

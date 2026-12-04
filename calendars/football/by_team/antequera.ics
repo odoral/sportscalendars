@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261202T131939Z
+DTSTAMP:20261204T100148Z
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
 SUMMARY:Primera Federación - Antequera - C.E. Europa
@@ -26,5 +26,15 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Betevé (Bcn)</li>\
  a TV Multi 4</li></ul></body></html>
 DESCRIPTION:- Open: Betevé (Bcn)\n- PPV: FanPlay TV\n- PPV: FootballClub 
  TV\n- PPV: LaLiga TV Multi 4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100148Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Primera Federación - Nàstic Tarragona - Antequera
+UID:813e5cd5-d0b8-30a1-af9d-a93e18f2337f
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
+ i>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR

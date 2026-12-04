@@ -16,21 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261201T123650Z
-DTSTART:20261203T200000Z
-DTEND:20261203T220000Z
-SUMMARY:Copa del Rey - Jaén - Valencia
-UID:dcf268ff-822b-33cb-8bec-dde0f708fba9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
-DESCRIPTION:- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261201T123650Z
+DTSTAMP:20261204T100148Z
 DTSTART:20261206T110000Z
 DTEND:20261206T130000Z
 SUMMARY:Primera Federación - R.M. Castilla - Jaén
 UID:7dd201b8-e528-3856-b510-569bc91f23a4
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
+  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
+ ción</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100148Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Primera Federación - Real Murcia - Jaén
+UID:fecf34be-d2b4-3bde-bc4d-0e0bf7923f62
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
   FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
  ción</li></ul></body></html>
