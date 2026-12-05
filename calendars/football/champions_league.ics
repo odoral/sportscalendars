@@ -16,176 +16,185 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261208T174500Z
 DTEND:20261208T194500Z
 SUMMARY:Champions League - Villarreal - Sabah FK
-UID:96a289af-495e-378c-b06c-bb23dac33dfa
+UID:a33c31e6-1d58-3784-be79-cf4eba18d0bc
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
  s 2</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261208T174500Z
 DTEND:20261208T194500Z
 SUMMARY:Champions League - Viking FK - Feyenoord
-UID:62ced1f8-3be3-3051-a956-8e8f2412562b
+UID:7f099f4d-1fde-3f06-b18b-ac1cfa150397
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
  s 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
 SUMMARY:Champions League - Roma - Sporting Portugal
-UID:8b69eba1-5fad-347f-95cc-e0b8d9ed62a8
+UID:901ad89e-2fad-3321-b5d5-99b59b17eb49
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 7</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 7
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 7
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
 SUMMARY:Champions League - Aston Villa - PSG
-UID:eabab7b8-7786-3951-b13d-71131508913d
+UID:5b2c0633-45df-3800-81dc-6d8181d91062
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 3</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - Manchester United - RB Leipzig
+UID:e04ff330-811e-3289-9293-e3c9f89cbe85
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 5
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - FC Bayern - Slavia Praha
+UID:4b06b50e-8f1b-3827-8658-0221970cab7c
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 6</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - AEK F.C. - Galatasaray
+UID:ad1c4901-d248-393f-b14c-12d099199178
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 9</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 9
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - Barcelona - Manchester City
+UID:3dd88d57-97e4-379b-aab3-aae92f0b7794
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s</li>\n<li>PPV: M+ Liga de Campeones 4</li>\n<li>PPV: Movistar Plus+</l
+ i>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 4\n-
+  PPV: Movistar Plus+\n- PPV: Orange Fútbol 1
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Champions League - Nápoles - Club Brugge
+UID:e508c1b1-fb97-3be2-831b-e34037f749bd
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 8</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 8
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T124515Z
+DTSTART:20261209T174500Z
+DTEND:20261209T194500Z
+SUMMARY:Champions League - Betis - Como 1907
+UID:6c480a89-a1b4-3cf5-bcc8-d975b2cdd74c
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
  s 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:Champions League - Manchester United - RB Leipzig
-UID:5f362506-2d22-3025-b3a2-5589485316bf
+DTSTAMP:20261205T124515Z
+DTSTART:20261209T174500Z
+DTEND:20261209T194500Z
+SUMMARY:Champions League - Slovan Bratislava - Shaktar Donetsk
+UID:f0e73889-9d42-3607-930c-a9da82d35d22
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
  s 5</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:Champions League - FC Bayern - Slavia Praha
-UID:a5984148-88f4-36f7-ae9f-4c4c9d4b1bf5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 6</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 6
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:Champions League - AEK F.C. - Galatasaray
-UID:0e6b1447-a654-3bce-ab7b-3e6197d5b2f5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 9</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 9
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:Champions League - Barcelona - Manchester City
-UID:006d662c-5971-3f79-81c0-0328683dc146
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: Movistar Plus+</li>\n<li>PPV: Orange Fútbol 1</li></ul>
- </body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: Movistar Plus+\n- PPV: Or
- ange Fútbol 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261208T200000Z
-DTEND:20261208T220000Z
-SUMMARY:Champions League - Nápoles - Club Brugge
-UID:3a017775-62e6-3704-afee-1076a5e909ba
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 8</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 8
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261209T174500Z
-DTEND:20261209T194500Z
-SUMMARY:Champions League - Betis - Como 1907
-UID:ac167e1f-c53c-3721-83d9-b29a2673cf21
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
-DTSTART:20261209T174500Z
-DTEND:20261209T194500Z
-SUMMARY:Champions League - Slovan Bratislava - Shaktar Donetsk
-UID:6ad11eba-4d07-3719-a008-73854ca80493
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - Arsenal - Real Madrid
-UID:ae3c936f-8c40-387c-8e11-5a831a716a41
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:c7288bb0-8e77-322e-b039-52c7d9f2e740
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - Borussia Dortmund - Inter de Milan
-UID:87511a5a-fc75-3692-a37e-0210abf23304
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:69ca1f8c-1fd0-31a3-9266-3f00c3c7a8eb
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 6</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 6
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - PSV Eindhoven - Atlético de Madrid
-UID:2c36375e-ae94-36c3-ba20-12b46e55d6e1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:8a20b73d-582e-3636-9d98-4580ef9a8463
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 2</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 2\n- PPV: M+ Liga de Campeones 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - Lens - Bodø/Glimt
-UID:2ad0d957-30c3-3444-8fe9-c42f922eb928
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:ac8d640b-2e58-325a-9a56-137eeeea3f1c
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 8</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 8
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - Liverpool - Porto
-UID:28be8c61-2404-3d30-bc3d-1ad3f6abaf0d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:985b8ec7-3ee5-3213-a1dd-2737a42a314c
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - LASK Linz - Fenerbahçe
-UID:29457cae-36eb-33ac-8a68-5f269c81bebb
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:16e3a0f8-2779-33bd-bcd4-2f4fd565e120
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 9</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 9
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261205T124515Z
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
 SUMMARY:Champions League - Stuttgart - Lille
-UID:245edfca-0db5-348b-8971-d644c001edda
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
+UID:b4a00614-d5fe-3362-94f8-205db5233cc3
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
+ s 4</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 7
 END:VEVENT
 END:VCALENDAR
