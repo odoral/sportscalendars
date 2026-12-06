@@ -16,11 +16,11 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261206T164004Z
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
 SUMMARY:Primera Federación - Antequera - C.E. Europa
-UID:da6b4f91-64ef-3667-94e3-89ed2ab60685
+UID:4dfcf814-a1cc-35e6-9a68-8900e872d002
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Betevé (Bcn)</li>\
  n<li>PPV: FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: LaLig
  a TV Multi 4</li></ul></body></html>
@@ -28,13 +28,23 @@ DESCRIPTION:- Open: Betevé (Bcn)\n- PPV: FanPlay TV\n- PPV: FootballClub
  TV\n- PPV: LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T130756Z
+DTSTAMP:20261206T164004Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Primera Federación - Nàstic Tarragona - Antequera
-UID:94fc233c-cd7e-3116-9cf3-6c8f83fa5cc2
+UID:813e5cd5-d0b8-30a1-af9d-a93e18f2337f
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
  i>PPV: FootballClub TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T164004Z
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:Copa del Rey - Antequera - Villarreal
+UID:345ead57-d4ef-32b5-a84a-97ece97248de
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
+ </body></html>
+DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 END:VCALENDAR
