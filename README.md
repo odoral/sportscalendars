@@ -278,6 +278,7 @@ You can import the URL into your favourite calendar app to receive daily updates
 |Liga Endesa| [Download ICS](https://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/liga_endesa.ics)| [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/liga_endesa.ics)|
 |Liga Femenina Endesa| [Download ICS](https://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/liga_femenina_endesa.ics)| [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/liga_femenina_endesa.ics)|
 |NBA| [Download ICS](https://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/nba.ics)| [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/nba.ics)|
+|NBA Cup| [Download ICS](https://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/nba_cup.ics)| [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/nba_cup.ics)|
 |Primera FEB| [Download ICS](https://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/primera_feb.ics)| [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://raw.githubusercontent.com/odoral/sportscalendars/master/calendars/basket/primera_feb.ics)|
 
 ### By Team
