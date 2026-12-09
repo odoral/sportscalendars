@@ -24,7 +24,7 @@ repositories {
 
 dependencies {
     implementation("info.picocli:picocli:4.7.7")
-    implementation("org.htmlunit:htmlunit:4.21.0")
+    implementation("org.htmlunit:htmlunit:5.9.0")
     implementation("org.mnode.ical4j:ical4j:3.2.19")
     implementation("org.slf4j:slf4j-api:2.0.20")
     implementation("com.google.guava:guava:33.8.0-jre")
