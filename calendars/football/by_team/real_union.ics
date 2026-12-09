@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261209T042422Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - Real Unión - Pontevedra
@@ -24,5 +24,15 @@ UID:c1a035dc-0112-34d6-b7ce-7cb57fcd3011
 X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TVG</li>\n<li>PPV:
   FanPlay TV</li>\n<li>PPV: FootballClub TV</li></ul></body></html>
 DESCRIPTION:- Open: TVG\n- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T042422Z
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+SUMMARY:Primera Federación - U.D. Logroñés - Real Unión
+UID:15e778bd-60b0-3a9a-ac4f-4f6fae4e0c02
+X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
+ i>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR
