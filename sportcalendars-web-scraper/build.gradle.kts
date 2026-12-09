@@ -1,6 +1,9 @@
+import org.gradle.jvm.tasks.Jar
+
 plugins {
     id("java")
-    id("io.ktor.plugin") version "2.3.13"
+    id("application")
+    id("com.gradleup.shadow") version "9.6.1"
 }
 
 application {
@@ -9,6 +12,11 @@ application {
 
 group = "org.doral"
 version = "1.0-SNAPSHOT"
+
+// run.sh expects the unversioned fat jar name produced by the old Ktor plugin.
+tasks.named<Jar>("shadowJar") {
+    archiveVersion.set("")
+}
 
 repositories {
     mavenCentral()
