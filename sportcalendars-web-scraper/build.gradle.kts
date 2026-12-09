@@ -1,3 +1,5 @@
+import org.gradle.jvm.tasks.Jar
+
 plugins {
     id("java")
     id("application")
@@ -10,6 +12,11 @@ application {
 
 group = "org.doral"
 version = "1.0-SNAPSHOT"
+
+// run.sh expects the unversioned fat jar name produced by the old Ktor plugin.
+tasks.named<Jar>("shadowJar") {
+    archiveVersion.set("")
+}
 
 repositories {
     mavenCentral()

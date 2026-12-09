@@ -24,10 +24,10 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Check
+      - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
-        with:
-          arguments: clean build
 
+      - name: Check
+        run: ./gradlew clean build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
