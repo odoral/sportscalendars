@@ -1,6 +1,7 @@
 plugins {
     id("java")
-    id("io.ktor.plugin") version "2.3.13"
+    id("application")
+    id("com.gradleup.shadow") version "9.6.1"
 }
 
 application {
