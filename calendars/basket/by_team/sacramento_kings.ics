@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,43 +16,53 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:NBA - Sacramento Kings - Minnesota Timberwolves
 UID:e62445d8-cc56-38b5-b083-d7f1296cdaf6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Oklahoma C. Thunder - Sacramento Kings
 UID:004ab84d-163a-38d6-8811-6c04fbcb0e6e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - New Orleans Pelicans - Sacramento Kings
+UID:f0e88215-fa06-395e-a660-2ac0f002b0d6
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

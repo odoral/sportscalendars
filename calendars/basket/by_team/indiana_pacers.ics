@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,43 +16,43 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Washington Wizards - Indiana Pacers
 UID:ba525f5f-387a-3e5c-9d8d-12af10ffbdbd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:NBA - Indiana Pacers - Detroit Pistons
 UID:99c70f40-6cab-3838-844f-2d0d056e65c3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Indiana Pacers - Golden State Warriors
 UID:f4e15846-5f2d-3a90-95e3-267e1cd59744
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:NBA - Indiana Pacers - Portland Trail Blazers
 UID:74f4e202-4ccc-3761-af7e-ec11d22be6f8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

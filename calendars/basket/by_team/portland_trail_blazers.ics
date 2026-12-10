@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,33 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
 SUMMARY:NBA - Portland Trail Blazers - Atlanta Hawks
 UID:c83d94c5-ab81-3e9c-a3df-3ec45da06969
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T040000Z
 DTEND:20261216T060000Z
 SUMMARY:NBA - Portland Trail Blazers - Denver Nuggets
 UID:f8923c05-d138-3aff-a432-204cd4487c25
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:NBA - Indiana Pacers - Portland Trail Blazers
 UID:74f4e202-4ccc-3761-af7e-ec11d22be6f8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

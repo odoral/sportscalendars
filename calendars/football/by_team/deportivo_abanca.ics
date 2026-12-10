@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,25 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261205T124515Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:Liga F - Deportivo Abanca - Real Sociedad F.
-UID:43e595ff-cd06-37e4-b26f-c223e7877aa8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
- /body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
- AZN 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261205T124515Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga F - Logroño United - Deportivo Abanca
 UID:c794bb76-3c2f-356a-9536-6776f97e67d1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li></
+ ul></body></html>
 DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

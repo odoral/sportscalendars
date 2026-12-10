@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,23 +16,22 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Lointek Gernika
-UID:f4a68b52-5b94-3ea4-82ad-bb84635e3452
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: ETB1 ON</li>\n<li>
- Open: Siroko TV</li>\n<li>PPV: M+ Baloncesto 4</li></ul></body></html>
-DESCRIPTION:- Open: ETB1 ON\n- Open: Siroko TV\n- PPV: M+ Baloncesto 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - Lointek Gernika - CAB Estepona
 UID:c0662d33-8b4d-3ac9-b891-e85187de7f5d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Lointek Gerni
+ ka
+UID:547a47b9-dfd1-3d4b-aefb-dcf3bfc57aed
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR

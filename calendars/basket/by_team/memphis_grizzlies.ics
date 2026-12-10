@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,53 +16,53 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
-DTSTART:20261209T023000Z
-DTEND:20261209T043000Z
-SUMMARY:NBA Cup - Memphis Grizzlies - San Antonio Spurs
-UID:21add732-d820-31fe-b526-cbec67a766ae
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Amazon Prime Video<
- /li>\n<li>PPV: NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:NBA - Memphis Grizzlies - Milwaukee Bucks
 UID:895eaede-cc7c-356e-b60e-3a19e4996751
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Golden State Warriors
 UID:9f592c56-32de-3a31-a43f-e8499f7b70e8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Golden State Warriors
 UID:9f592c56-32de-3a31-a43f-e8499f7b70e8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Miami Heat
 UID:2d1fb5f9-6d66-35ca-96bc-619c74575c6f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - Memphis Grizzlies - Houston Rockets
+UID:44fd3925-b94a-3a17-801b-b5658d088bb4
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,25 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
 SUMMARY:Liga EA Sports - Deportivo - Athletic Club
 UID:13cf5182-781c-3e44-ba52-59ebcb59c21e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li
- >PPV: Movistar Plus+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></ht
- ml>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
+ s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
   1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Copa del Rey - Mirandés - Deportivo
 UID:696473e7-f4a0-320c-a705-910db408b340
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 END:VCALENDAR

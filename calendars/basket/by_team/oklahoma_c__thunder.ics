@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,33 +16,43 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T020000Z
 DTEND:20261211T040000Z
 SUMMARY:NBA - Phoenix Suns - Oklahoma C. Thunder
 UID:94a9f145-a0d4-38dc-a3d5-2cd28d3ce22c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:NBA - Oklahoma C. Thunder - Toronto Raptors
 UID:a8fa5804-24be-34b8-95ff-102dd1c6b17c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Amazon Prime Video<
- /li>\n<li>PPV: NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
 DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Oklahoma C. Thunder - Sacramento Kings
 UID:004ab84d-163a-38d6-8811-6c04fbcb0e6e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Charlotte Hornets - Oklahoma C. Thunder
+UID:b4499369-ead2-3b5d-bac7-0dc18cdd035c
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

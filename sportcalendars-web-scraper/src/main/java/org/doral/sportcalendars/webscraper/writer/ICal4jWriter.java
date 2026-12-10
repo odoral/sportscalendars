@@ -17,6 +17,7 @@ import org.slf4j.LoggerFactory;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import java.time.Instant;
 import java.time.ZoneOffset;
 import java.util.Comparator;
 import java.util.List;
@@ -63,14 +64,14 @@ public class ICal4jWriter implements ICalendarWriter {
         String html = toHTML(sportEvent, sportEvent.getChannels());
         XProperty htmlProp = new XProperty("X-ALT-DESC", htmlParameters, html);
 
-        return new VEvent(
+        VEvent event = new VEvent(
                 buildDateTime(sportEvent.getStartTimestamp()),
                 buildDateTime(DateUtils.addHours(sportEvent.getStartTimestamp(), 2)),
-                sportEvent.getName())
-                .withProperty(buildUid(sportEvent))
-                .withProperty(htmlProp)
-                .withProperty(new Description(toPlain(sportEvent, sportEvent.getChannels())))
-                .getFluentTarget();
+                sportEvent.getName());
+        event.add(buildUid(sportEvent));
+        event.add(htmlProp);
+        event.add(new Description(toPlain(sportEvent, sportEvent.getChannels())));
+        return event;
     }
 
     private static Uid buildUid(SportEvent sportEvent) {
@@ -89,10 +90,8 @@ public class ICal4jWriter implements ICalendarWriter {
         return value == null ? "" : value.trim();
     }
 
-    private static DateTime buildDateTime(java.util.Date timestamp) {
-        DateTime dateTime = new DateTime(true);
-        dateTime.setTime(timestamp.getTime());
-        return dateTime;
+    private static Instant buildDateTime(java.util.Date timestamp) {
+        return timestamp.toInstant();
     }
 
     protected String toHTML(SportEvent sportEvent, List<Channel> channels) {

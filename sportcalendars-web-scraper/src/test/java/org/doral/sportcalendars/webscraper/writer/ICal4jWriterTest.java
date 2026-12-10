@@ -59,6 +59,6 @@ class ICal4jWriterTest {
     }
 
     private static String uid(VEvent vEvent) {
-        return ((Uid) vEvent.getProperty("UID")).getValue();
+        return ((Uid) vEvent.getRequiredProperty("UID")).getValue();
     }
 }

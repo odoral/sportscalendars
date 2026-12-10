@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,33 +16,41 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Real Sociedad - SCU Torreense
 UID:c55bd37c-54de-3b39-96d4-21e5f4bf69a8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M
+ + Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga EA Sports - Real Sociedad - Getafe
 UID:6b6a85a8-28ea-3244-9e05-0613f059ba0f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T013214Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Copa del Rey - Reus FC Reddis - Real Sociedad
 UID:6cdc6000-266e-392b-89bc-42bcd3491147
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Liga EA Sports - Barcelona - Real Sociedad
+UID:0ba4a7c1-08e0-304f-bebe-750ff07211ca
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 END:VCALENDAR

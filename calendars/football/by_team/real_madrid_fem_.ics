@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,23 +16,33 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T193000Z
 DTEND:20261212T213000Z
 SUMMARY:Liga F - Alavés Fem. - Real Madrid Fem.
 UID:3d967a0e-61d3-35d8-81ba-0e630f1de01b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
+ AZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - A.S. Roma Fem. - Real Madrid Fem.
 UID:bc34a6dc-312d-35ef-be9b-7c034a269326
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Copa de la Reina - C.D. Argual - Real Madrid Fem.
+UID:00f81218-80ff-38a2-a2f9-0c4eade9a7c8
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

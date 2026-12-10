@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,1659 +16,1753 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:Liga F - Deportivo Abanca - Real Sociedad F.
-UID:43e595ff-cd06-37e4-b26f-c223e7877aa8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
- /body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
- AZN 1
+DTSTAMP:20261210T111026Z
+DTSTART:20261210T130000Z
+DTEND:20261210T150000Z
+SUMMARY:Mundial Sub-17 - España - Senegal
+UID:1c5c0290-a157-36da-a502-e7875e4fb46e
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T174500Z
-DTEND:20261209T194500Z
-SUMMARY:Champions League - Betis - Como 1907
-UID:6c480a89-a1b4-3cf5-bcc8-d975b2cdd74c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 3
+DTSTAMP:20261210T111026Z
+DTSTART:20261210T150000Z
+DTEND:20261210T170000Z
+SUMMARY:Mundial Sub-17 - Francia - Italia
+UID:ac827e12-649b-327d-b551-52deb5269cc7
+X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T174500Z
-DTEND:20261209T194500Z
-SUMMARY:Champions League - Slovan Bratislava - Shaktar Donetsk
-UID:f0e73889-9d42-3607-930c-a9da82d35d22
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 5</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 5
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga F - Eibar Fem. - Logroño United
-UID:1fb3518a-6c80-3b98-b27d-79f1298b60d4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN 2</li>\n<li>PPV: M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga EA Sports - Rayo Vallecano - Athletic Club
-UID:d3ea8958-456b-3877-bf52-3d2417c8a720
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Multi 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga F - Sevilla FC Fem. - Granada Fem.
-UID:eb015b3b-5650-3102-a64a-a7cefb0878d4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - Arsenal - Real Madrid
-UID:c7288bb0-8e77-322e-b039-52c7d9f2e740
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - Borussia Dortmund - Inter de Milan
-UID:69ca1f8c-1fd0-31a3-9266-3f00c3c7a8eb
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 6</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 6
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - PSV Eindhoven - Atlético de Madrid
-UID:8a20b73d-582e-3636-9d98-4580ef9a8463
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 2</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 2\n- PPV: M+ Liga de Campeones 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - Lens - Bodø/Glimt
-UID:ac8d640b-2e58-325a-9a56-137eeeea3f1c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 8</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 8
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - Liverpool - Porto
-UID:985b8ec7-3ee5-3213-a1dd-2737a42a314c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 5
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - LASK Linz - Fenerbahçe
-UID:16e3a0f8-2779-33bd-bcd4-2f4fd565e120
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 9</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 9
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Champions League - Stuttgart - Lille
-UID:b4a00614-d5fe-3362-94f8-205db5233cc3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 4</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 4\n- PPV: M+ Liga de Campeones 7
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Hypermotion - Granada C.F. - Tenerife
-UID:1948565f-77cb-3109-9b84-79504c3a78ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
-DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
- ulti 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Hypermotion - C.D. Castellón - Eibar
-UID:da3f4441-75ea-3113-81e9-5aafda7d18f9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion 3</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion 3\n- PPV: LaLiga TV
-  Multi 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Hypermotion - F.C. Andorra - Mallorca
-UID:6e80463d-152c-3ac3-bdee-11440fc1b5e6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: IB3</li>\n<li>PPV:
-  DAZN</li>\n<li>PPV: LaLiga TV Hypermotion 2</li>\n<li>PPV: LaLiga TV Mu
- lti 5</li></ul></body></html>
-DESCRIPTION:- Open: IB3\n- PPV: DAZN\n- PPV: LaLiga TV Hypermotion 2\n- P
- PV: LaLiga TV Multi 5
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Conference League - Getafe - Inter Club d'Escaldes
 UID:637813d6-46b2-3639-820b-fad5703ba691
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 2</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 2</li>\n<li>PPV:
+  M+ Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 2\n- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - O. Marsella - Celta
 UID:4ec77be2-2dde-3958-a976-754ee20680c3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV: Movistar Plus+</l
- i></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M
+ + Liga de Campeones 3</li>\n<li>PPV: Movistar Plus+</li></ul></body></ht
+ ml>
 DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 3\n-
   PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Ararat-Armenia - NEC Nijmegen
 UID:4bf8aba9-f790-3904-b8d9-bcc6d6df8db9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 13</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 13</li>\n<li>PPV
+ : M+ Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 13\n- PPV: M+ Liga de Campeones 3
- 
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Jagiellonia Bialystok - Crystal Palace
 UID:3fa02ed7-2436-3a1c-92ec-ebf6d208fe27
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 7</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 7
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - AC Omonia - Celtic FC
 UID:87ae1a8f-049c-39cf-871e-8c5fbc13c6f0
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 8</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 8</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 8
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Hapoel Beer Sheva - Juventus
 UID:3e3e7fa4-85d4-3488-b355-1fea7afdb1cb
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 9</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 9</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 9
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Stade Rennais - Dinamo Zagreb
 UID:585d1ce0-e97d-3fb4-ae26-60cf5615a9ec
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 6</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 6</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 6
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Anderlecht - Hoffenheim
 UID:01f182b7-88ef-3a89-9b1f-65d9eeef7b88
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 4</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - AZ Alkmaar - Sturm Graz
 UID:3db000b1-60e7-3b8d-997e-738cd405925e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 5</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
+DTSTART:20261210T174500Z
+DTEND:20261210T194500Z
+SUMMARY:Europa League - NK Celje - Olympiacos
+UID:bdaa4608-0a47-3217-8bd6-ae1e5ccb770e
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 10</li>\n<li>PPV
+ : M+ Liga de Campeones 3</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Liga de Campeones 10\n- PPV: M+ Liga de Campeones 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Real Sociedad - SCU Torreense
 UID:c55bd37c-54de-3b39-96d4-21e5f4bf69a8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M
+ + Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - A.C. Milan - Sunderland
 UID:ae28cdaa-fad2-3565-8200-92a230fa176c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 2</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 2</li>\n<li>PPV:
+  M+ Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 2\n- PPV: M+ Liga de Campeones 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Olympique Lyon - Union Saint-Gilloise
 UID:2756de4e-59cf-384f-b0f8-2a6cfae87281
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 5</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Levski Sofia - Lillestrøm SK
 UID:b3dab496-c2c7-35e7-bb2c-dd563e967262
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 7</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 7
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Lech Poznan - Ferencvaros
 UID:a2d706c9-ea58-3bc2-af40-c4a47153fa50
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 12</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 12</li>\n<li>PPV
+ : M+ Liga de Campeones 3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 12\n- PPV: M+ Liga de Campeones 3
- 
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Bournemouth - Viktoria Plzen
 UID:a504bdf4-36aa-3f95-801d-bcb804e17a02
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 9</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 9</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 9
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Bayer Leverkusen - Besiktas
 UID:188f9b3e-7f4e-3ecf-90b0-a01be60d127a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 4</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261210T200000Z
-DTEND:20261210T220000Z
-SUMMARY:Europa League - NK Celje - Olympiacos
-UID:bdaa4608-0a47-3217-8bd6-ae1e5ccb770e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 10</li>\n<li>PPV: M+ Liga de Campeones 3</li></ul></body></html>
-DESCRIPTION:- PPV: M+ Liga de Campeones 10\n- PPV: M+ Liga de Campeones 3
- 
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Red Bull Salzburg - Sparta Praga
 UID:e0b21c36-0a36-351d-8ccd-33ec8fcc14e1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 6</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 6</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 6
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Europa League - Benfica - OFI Creta
 UID:cb580885-9c93-3fd3-a2b3-3c6395b8219a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 8</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 8</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 8
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T180000Z
 DTEND:20261211T200000Z
 SUMMARY:Primera Federación - Rayo Majadahonda - Huesca
 UID:335f4ba6-84d6-30a0-99f1-846c0441539a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:Bundesliga - Hamburger S.V. - Schalke 04
 UID:d9ae0734-0d72-31bb-809c-c8bae86ce178
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 3
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:Liga Hypermotion - Almería - Albacete
 UID:001b4ac7-6981-3ee6-a8d9-863c4c824b89
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: L
- aLiga TV Multi 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: LaLiga TV Multi 5</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2\n- PPV: LaLiga TV Multi 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T194500Z
 DTEND:20261211T214500Z
 SUMMARY:Ligue 1 - Auxerre - Toulouse
 UID:c58e053a-61e7-3612-b4f5-bba0417604ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T194500Z
 DTEND:20261211T214500Z
 SUMMARY:Serie A Italia - Udinese - Frosinone
 UID:acd297b5-8b3f-3e17-a3ec-9b3c13693242
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 4
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
 SUMMARY:Liga EA Sports - Elche - Sevilla
 UID:05042d78-ce3f-3eda-8bc0-55affa8cc9f1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T201500Z
 DTEND:20261211T221500Z
 SUMMARY:Primera Federación - Sant Andreu - Alcorcón
 UID:57f454c3-494c-3a90-a31f-c37acf0ff9aa
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T120000Z
 DTEND:20261212T140000Z
 SUMMARY:Primera Federación - Cartagena - At. Madrid B
 UID:2fb412fc-e6dc-3d77-bd4f-7ffa87310344
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:Liga EA Sports - Levante - Alavés
 UID:e80a1047-80ed-323b-b674-df0f235b4497
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: M+ LaLiga</li></u
+ l></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:Liga Hypermotion - Leganés - AD Ceuta
 UID:3fa1c9f0-48e1-39a1-91b7-339db0762046
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T140000Z
 DTEND:20261212T160000Z
 SUMMARY:Serie A Italia - Cagliari - Venezia F.C.
 UID:cc3e78b5-e9b6-383e-8836-ffa644a45b47
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Bundesliga - Paderborn 07 - SV Elversberg
 UID:169f1907-f654-3a82-853c-202774fc488e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Bundesliga - Stuttgart - Union Berlin
 UID:7c3a8beb-42cd-35ce-b570-d9ff1b814403
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Bundesliga - Borussia Dortmund - Augsburgo
 UID:7843fbd9-6140-30e7-b040-77d63d4af927
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos 2</li>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: M+ Vamos 2</li>\n
+ <li>PPV: Orange Fútbol 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos 2\n- PPV: Orange Fútbol 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Bundesliga - FC Köln - RB Leipzig
 UID:cddb6226-9cc4-3d1a-8eec-5cb2e5933ac3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Liga F - Madrid C.F.F. - FC Badalona Women
 UID:6483801d-2ad3-35bc-8dfb-54dc6913a55e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: Teledeporte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</l
- i></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Esport3 (Web)</li>\n<li>Open: Telede
+ porte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></ht
+ ml>
 DESCRIPTION:- Open: Esport3 (Web)\n- Open: Teledeporte\n- Open: rtve Play
  \n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Premier League - Liverpool - Leeds Utd
 UID:05ef698a-bc15-37a1-a81d-5e2ef26ff972
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Premier League - Fulham - Brentford
 UID:25ffb20b-3388-3b3d-a009-591fd93ca438
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 3</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Premier League - Ipswich Town - Newcastle
 UID:eb34ae8b-d060-3706-82f8-5cf83372b777
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 4</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Primera Federación - Juv. Torremolinos - C.E. Europa
 UID:58c283ac-a8d9-31d1-83ef-0e1f7fa11bc6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li>\n<li
- >PPV: FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV
-  Multi 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li>\n<li>PPV: FanPlay TV</
+ li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul>
+ </body></html>
 DESCRIPTION:- Open: Esport 3\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n
  - PPV: LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T151500Z
 DTEND:20261212T171500Z
 SUMMARY:Liga EA Sports - Villarreal - Rayo Vallecano
 UID:3af7809a-b4fa-3e4a-863e-3a47e2c0b510
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T151500Z
 DTEND:20261212T171500Z
 SUMMARY:Liga Hypermotion - Cádiz - Sabadell
 UID:bc02ca61-f7e5-319c-9280-b6727505a992
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: O
- range Fútbol 2</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: Orange Fútbol 2</li
+ ></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2\n- PPV: Orange Fútbol 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Liga F - Valencia Féminas - Barcelona Femenino
 UID:c8385d76-c8f4-34be-a1b8-5b01d74b31c5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos 3
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li>\n<li>
+ PPV: M+ Vamos 3</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Primera Federación - Lugo - Cultural Leonesa
 UID:1394aac7-e7f9-3545-8dfd-f293e96573fd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Primera Federación - Mirandés - Deportivo Fabril
 UID:30dcb3ea-b5ec-3abd-b121-998af9ef2cd3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Primera Federación - Zamora C.F. - Barakaldo
 UID:c2e00ef3-2a08-34b6-aaf4-f24a5af843a8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Primera Federación - Algeciras - Teruel
 UID:e421a341-0afa-302a-a06b-80597ffdbe3d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 5</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 5</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T161500Z
 DTEND:20261212T181500Z
 SUMMARY:Ligue 1 - PSG - Paris FC
 UID:fe1b6b09-d2b2-3b21-a967-f034dd1cd738
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:FIFA Intercontinental Cup - Palmeiras - Mamelodi Sundowns
+UID:9b8ef0e5-69fa-30a1-a284-9106d58a46bb
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
 SUMMARY:Serie A Italia - U.S. Lecce - Sassuolo
 UID:3e4e02f6-3c65-35b4-b18c-05f86e43a7dc
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Bundesliga - Borussia Mönchengladbach - Eintracht Frankfurt
 UID:00b1dc17-c914-3acb-9076-0a63157f2504
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Liga EA Sports - Málaga - Barcelona
 UID:42883226-9878-3e47-bb74-32d59e647323
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Liga Hypermotion - Real Oviedo - Real Sociedad B
 UID:068029ae-0de1-3834-b850-1281355229a8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Premier League - Manchester City - Chelsea
 UID:4ddb8313-4eaf-303c-addf-ed6692ff77f9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Liga de Campeones</li>\n<li>PPV: Movistar Plus+</li></ul></body></ht
- ml>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Liga de Campeones\n- PPV: Movistar Plu
- s+
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li>\n<li>
+ PPV: M+ Liga de Campeones</li>\n<li>PPV: Movistar Plus+</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1\n- PPV: M+ Liga de Campeones\n- PP
+ V: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - Real Unión - Pontevedra
 UID:c1a035dc-0112-34d6-b7ce-7cb57fcd3011
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TVG</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Mult
- i 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: TVG</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></bod
+ y></html>
 DESCRIPTION:- Open: TVG\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - Nàstic Tarragona - Antequera
 UID:4e241b30-63d0-39af-8d14-cd4e20b3f57b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - Unionistas - Ponferradina
 UID:0a521374-1aec-34b8-95c4-e52e1477bf16
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - C.D. Coria - U.D. Logroñés
 UID:5dc61c98-903d-37cb-acdb-08441d9302e2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
 SUMMARY:Primera Federación - Águilas F.C. - Villarreal B
 UID:03afb9b7-2d44-33dd-b6b1-0dfd2d8bf637
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 5</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 5</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T193000Z
 DTEND:20261212T213000Z
 SUMMARY:Liga F - Alavés Fem. - Real Madrid Fem.
 UID:3d967a0e-61d3-35d8-81ba-0e630f1de01b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
+ AZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Ligue 1 - Niza - Lens
 UID:07776358-8c08-38e7-a392-b5e1e7c3de9b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Ligue 1 - Stade Brestois - Troyes
 UID:c3edde94-25c3-3eb2-918d-125747d542ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Ligue 1 - Le Havre AC - Le Mans
 UID:23b876ea-e7bf-35a9-b2ff-3a295872fc23
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Ligue 1 - Angers - Strasbourg Alsace
 UID:1ed7af6d-6174-3c3d-b34c-42630db5b9ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Serie A Italia - Como 1907 - Bologna
 UID:9aa328e6-fc21-3c5c-add1-03325f2b2b98
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  Movistar Plus+</li>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: Movistar Plus+</l
+ i>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Liga EA Sports - Betis - Racing de Santander
 UID:798ee3f8-60d6-31ba-996c-7fc22e94c87a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Liga Hypermotion - Las Palmas - Celta B
 UID:5ebded21-4e8e-38a3-8fc3-d187624746e5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV Canaria</li>\n<
- li>Open: TVG</li>\n<li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermotion</l
- i>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: LaLiga TV Multi 3</li></ul
- ></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: TV Canaria</li>\n<li>Open: TVG</li>\
+ n<li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermotion</li>\n<li>PPV: LaLig
+ a TV Multi 2</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- Open: TV Canaria\n- Open: TVG\n- PPV: DAZN\n- PPV: LaLiga T
  V Hypermotion\n- PPV: LaLiga TV Multi 2\n- PPV: LaLiga TV Multi 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Primera Federación - R.M. Castilla - Real Zaragoza
 UID:4f8fa2e6-ae93-3be2-8d6a-3faeab5fc246
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>Open: Aragón TV</li>\n<li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
- <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
- dy></html>
+X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón T
+ V</li>\n<li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n<li>PPV: FootballC
+ lub TV</li>\n<li>PPV: Primera Federación</li></ul></body></html>
 DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- PPV: DAZN\n- PPV: F
  anPlay TV\n- PPV: FootballClub TV\n- PPV: Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga F - Real Sociedad F. - At. Madrid Fem.
 UID:0688a2e8-d910-3305-a421-6a8701c5faa9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  Movistar Plus+</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: Movistar Plus+
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li>\n<li>
+ PPV: Movistar Plus+</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga F - Granada Fem. - Athletic Club Fem.
 UID:8d00a324-0cc6-36aa-a016-83d7d13a6999
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Primera Federación - Bilbao Athletic - UD Ourense
 UID:b8560f68-ba48-3b98-aeb5-d496b275b2d6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Primera Federación - Racing Ferrol - Cacereño
 UID:1fee6c44-0618-30fd-9507-c9758b45f519
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Serie A Italia - Lazio - Roma
 UID:2d8bf596-5d43-33af-a520-c2b508727135
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 4</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 4
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Liga EA Sports - Atlético de Madrid - Valencia
 UID:7ae19653-46ed-3172-bf85-093d81da7de6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Liga Hypermotion - Eibar - Sporting de Gijón
 UID:782ee024-58fb-3cb5-bf73-d6c62e14a04d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: O
- range Fútbol 2</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: Orange Fútbol 2</li
+ ></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2\n- PPV: Orange Fútbol 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Ligue 1 - FC Lorient - Lille
 UID:22333cb9-8a05-38f6-b0aa-ad8e3604d956
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Premier League - Arsenal - Bournemouth
 UID:c367ab6a-f356-3c2f-9b10-7e0616933b07
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Premier League - Brighton - Everton
 UID:f65d68da-13ab-36af-8ef3-db6e1a36c2df
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Premier League - Sunderland - Nottingham Forest
 UID:58664f17-23f7-3d68-b36b-a259fe0b5f6d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 3</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Serie A Italia - Inter de Milan - Torino
 UID:9ab3c2ae-e08f-30d3-9ddc-caecdd52ac8b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 5
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T143000Z
 DTEND:20261213T163000Z
 SUMMARY:Bundesliga - Mainz 05 - Friburgo
 UID:3820f0c1-e383-3a48-8f91-1c50b1b48ccf
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Liga F - RCD Espanyol Fem. - Sevilla FC Fem.
 UID:dcb1293d-2c5d-337c-bfe5-1edc1af84720
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Esport3 (Web)</li>\n<li>Open: rtve P
+ lay</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 4</li></ul></body></html>
+DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN\n- PPV:
+  DAZN 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Primera Federación - Real Murcia - Jaén
 UID:fecf34be-d2b4-3bde-bc4d-0e0bf7923f62
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Primera Federación - CD Extremadura - Arenas Club
 UID:768257a1-7250-3c51-96ee-775fd22242a2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
 SUMMARY:Liga EA Sports - Deportivo - Athletic Club
 UID:13cf5182-781c-3e44-ba52-59ebcb59c21e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li
- >PPV: Movistar Plus+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></ht
- ml>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
+ s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
   1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
 SUMMARY:Liga Hypermotion - Granada C.F. - Girona
 UID:08ca7ff1-d7e1-323d-a1a8-906e0dccdd1a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: O
- range Fútbol 2</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li>\n<li>PPV: Orange Fútbol 2</li
+ ></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2\n- PPV: Orange Fútbol 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T161500Z
 DTEND:20261213T181500Z
 SUMMARY:Ligue 1 - Stade Rennais - Mónaco
 UID:bf606c8e-8846-31d0-ab73-5bc0176e7cdf
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
 SUMMARY:Bundesliga - Hoffenheim - FC Bayern
 UID:d4646614-5d40-3d83-9364-2a21c30316ee
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 5
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
 SUMMARY:Liga F - Costa Adeje Tenerife - Eibar Fem.
 UID:1eb8a7c6-e64e-3dc0-ad00-02587011ceab
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos 3
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li>\n<li>
+ PPV: M+ Vamos 3</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
 SUMMARY:Premier League - Coventry City - Aston Villa
 UID:7ee49e69-e336-343c-949e-4fbd9a68a4a5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Serie A Italia - Parma - Fiorentina
 UID:26827cd7-48c9-3c7b-926f-bc5395ff903e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T171500Z
 DTEND:20261213T191500Z
 SUMMARY:Primera Federación - Real Avilés - Mérida
 UID:cf264d81-2fa3-3070-a44f-ca095dbcdfcb
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga EA Sports - Real Sociedad - Getafe
 UID:6b6a85a8-28ea-3244-9e05-0613f059ba0f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga F - Logroño United - Deportivo Abanca
 UID:c794bb76-3c2f-356a-9536-6776f97e67d1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li></
+ ul></body></html>
 DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga Hypermotion - Mallorca - Burgos C.F.
 UID:f52f6db7-2a95-386d-98dd-722ba98715f2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga Hypermotion - Córdoba - C.D. Castellón
 UID:c18de966-a9ca-35ec-83f2-93590fd3cae5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
 SUMMARY:Bundesliga - Werder Bremen - Bayer Leverkusen
 UID:1510dc27-efb2-30b9-9117-ed73e147b6a7
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Premier League - Crystal Palace - Manchester United
 UID:529f3224-6c12-3073-9c94-b66c57bc77ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T193000Z
 DTEND:20261213T213000Z
 SUMMARY:Primera Federación - Hércules - U.D. Ibiza
 UID:fcb65f7e-ac71-374d-ae64-4f779f80c7b1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214500Z
 SUMMARY:Ligue 1 - Olympique Lyon - O. Marsella
 UID:e8859026-57bb-3b12-ae6c-47a80e883393
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214500Z
 SUMMARY:Serie A Italia - Nápoles - A.C. Milan
 UID:72d48800-7a6c-37fa-9796-9473233fd1bc
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Multi 5</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Multi 5
+ </li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Multi 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Liga EA Sports - Real Madrid - Osasuna
 UID:794a5906-a339-36d1-bb1b-e3fea9a86fc8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li>\
+ n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Multi 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Liga Hypermotion - Valladolid - Tenerife
 UID:203bfcb9-2e1c-3869-acff-fb6be6b480e4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T173000Z
 DTEND:20261214T193000Z
 SUMMARY:Serie A Italia - Atalanta - Genoa
 UID:0cdfebbf-57f6-38d7-8a8e-27c91323b8cf
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T193000Z
 DTEND:20261214T213000Z
 SUMMARY:Liga Hypermotion - C.D. Eldense - F.C. Andorra
 UID:20bf5b92-3a93-3651-a11a-8be87194f910
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T194500Z
 DTEND:20261214T214500Z
 SUMMARY:Serie A Italia - Juventus - A.C. Monza
 UID:a8ab871c-96d5-33ed-8161-f81de9b63fb0
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
 SUMMARY:Liga EA Sports - Espanyol - Celta
 UID:cca275f6-5760-37be-b741-a1c49521cfb5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
 SUMMARY:Premier League - Hull City - Tottenham
 UID:98ab7705-f4c0-3f18-804e-6a06302e2632
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:Copa del Rey - Zamora C.F. - Betis
 UID:fc687833-dad9-3543-9ada-4dead23ffb34
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:Copa del Rey - C.E. Europa - Málaga
 UID:bde7314a-3566-3e24-bcd5-b0e73bfae205
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Copa del Rey - Real Zaragoza - Barcelona
 UID:ce53f12d-1160-3f40-b0c7-ac4233ffd93b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: La 1</li>\n<li>Ope
- n: TV3</li>\n<li>Open: rtve Play</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: La 1</li>\n<li>Open: TV3</li>\n<li>O
+ pen: rtve Play</li></ul></body></html>
 DESCRIPTION:- Open: La 1\n- Open: TV3\n- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Copa del Rey - Antequera - Villarreal
 UID:345ead57-d4ef-32b5-a84a-97ece97248de
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Copa del Rey - Cartagena - Sevilla
 UID:d95d23ef-a13b-38d1-a5ea-4bf5ffc7392d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Otras competiciones - Bologna - SSD Palermo
 UID:fad83e6a-7646-3f21-aa31-163d35650ba8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Copa del Rey - Reus FC Reddis - Real Sociedad
 UID:6cdc6000-266e-392b-89bc-42bcd3491147
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Copa del Rey - Girona - Alavés
 UID:dcf11c34-9ca6-3d38-81cf-9d2bad6a5e0d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Copa del Rey - C.D. Castellón - Albacete
 UID:d9ab53f5-a3e3-3719-aa28-a19307126a88
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Copa del Rey - Rayo Majadahonda - Osasuna
 UID:616d6aae-4d22-3c5c-9862-bf6fc44deee8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Liga F - Costa Adeje Tenerife - Alavés Fem.
 UID:ae2ccbba-0516-3726-9968-d0d6edb74331
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Copa del Rey - Mirandés - Deportivo
 UID:696473e7-f4a0-320c-a705-910db408b340
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Copa del Rey - Sant Andreu - Valencia
 UID:6c03e53c-74b2-3ffc-938f-758aafd1e57a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Copa del Rey - Arosa S.C. - Atlético de Madrid
 UID:023798f7-0dfc-3c0b-a96a-ccd97361ea71
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - Olympique Lyon (Fem.) - BK Häcken Fem.
- 
 UID:fc5dd834-4d61-3ec3-b001-83ce5f27be8a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - FC Bayern Fem. - Barcelona Femenino
 UID:42d965de-bdab-342e-a9d7-b65460e02003
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV3</li>\n<li>PPV:
-  Disney+</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: TV3</li>\n<li>PPV: Disney+</li></ul>
+ </body></html>
 DESCRIPTION:- Open: TV3\n- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - Manchester City F. - Austria Wien Frau
  en
 UID:70c46e63-3b3a-3a11-80f9-93d35ab16692
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - PSG (Fem.) - Juventus Women
 UID:279d26b1-35cb-33b5-bca4-32d4c7fe2ebb
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - A.S. Roma Fem. - Real Madrid Fem.
 UID:bc34a6dc-312d-35ef-be9b-7c034a269326
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - Inter de Milan Fem. - Arsenal Fem.
 UID:9dfade73-07b9-3b8d-967b-8c6e685d57b6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - OH Leuven Fem. - Chelsea Women
 UID:133e2d91-2f2a-33b4-a580-814a5275e0fd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - HB Køge Kvinder - Benfica Fem.
 UID:41e4003b-884b-3693-8a12-8a0069bea706
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - Servette F.C. - Paris FC Fem.
 UID:4d200f42-4f95-3888-b285-7eff2053b8f6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Disney+</li></ul></
- body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Disney+</li></ul></body></html>
 DESCRIPTION:- PPV: Disney+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Copa del Rey - Cádiz - Sporting de Gijón
 UID:3a897cf6-3506-318e-9897-33ef776d7708
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Copa del Rey - F.C. Andorra - Tenerife
 UID:46fe3962-3ab9-3f12-bb45-a69478a715e7
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:Conference League - Ajax - Getafe
 UID:9f68a7aa-1a6a-30af-948b-2856dcd8f452
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s</li>\n<li>PPV: Movistar Plus+</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M
+ ovistar Plus+</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:Copa del Rey - Real Ávila - Real Madrid
 UID:98b01117-8bd8-34ce-8d11-e92c5e5bcfad
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
-DESCRIPTION:- PPV: Movistar+
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar Plus+</li></ul></body></html
+ >
+DESCRIPTION:- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:Copa del Rey - Granada C.F. - Athletic Club
 UID:a1d57c9c-9a43-36bd-bb3a-9856968ebd53
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T173000Z
 DTEND:20261218T193000Z
 SUMMARY:Serie A Italia - Frosinone - Lazio
 UID:dc5a4e12-523c-3f3b-aeef-c361e2618ad6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T180000Z
 DTEND:20261218T200000Z
 SUMMARY:Primera Federación - At. Madrid B - Algeciras
 UID:62e37218-89b7-39bb-8380-2bb11a2900f2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Bundesliga - FC Bayern - Werder Bremen
 UID:5223586c-809f-37e4-818a-0af126e3f7ee
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Copa de la Reina - FC Badalona Women - Sevilla FC Fem.
 UID:67b5d076-61f3-3646-8eab-f926d4e80280
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Primera Federación - U.D. Logroñés - Real Unión
 UID:15e778bd-60b0-3a9a-ac4f-4f6fae4e0c02
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: FanPlay TV</li>\n<l
- i>PPV: FootballClub TV</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T194500Z
 DTEND:20261218T214500Z
 SUMMARY:Serie A Italia - U.S. Lecce - Inter de Milan
 UID:c9d2d372-9337-3fb6-a7d3-e3526b7b6d80
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T201500Z
 DTEND:20261218T221500Z
 SUMMARY:Primera Federación - U.D. Ibiza - Real Murcia
 UID:0751138b-5a9e-3ecc-9bff-350ae68624e2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  FanPlay TV</li>\n<li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federa
- ción</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:Primera Federación - Ponferradina - Bilbao Athletic
+UID:613a279f-b5e6-3d33-ae81-7b78331b2e64
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Premier League - Brentford - Newcastle
+UID:44a6e415-e720-3ed1-8c6b-648034b87003
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
+SUMMARY:Liga EA Sports - Sevilla - Racing de Santander
+UID:90607482-b4cc-3586-9e80-efe67a14db7e
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
+SUMMARY:Liga Hypermotion - Sabadell - Las Palmas
+UID:88d4cda1-7bf1-319a-916f-9423fd23c7d2
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T140000Z
+DTEND:20261219T160000Z
+SUMMARY:Serie A Italia - Sassuolo - Parma
+UID:a409e680-f827-34cd-9d1d-f1452ab15703
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Bundesliga - Bayer Leverkusen - Eintracht Frankfurt
+UID:0ebb952c-946a-349f-83de-5d645e19bae5
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Bundesliga - Mainz 05 - FC Köln
+UID:4e9b9497-42b0-360f-977f-8a8c20f304fe
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Bundesliga - SV Elversberg - Hamburger S.V.
+UID:593a8281-6a12-3343-9944-badbd61c9b7b
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Bundesliga - Augsburgo - Paderborn 07
+UID:e4016445-583f-3d73-94cf-33565d08ec53
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Premier League - Leeds Utd - Fulham
+UID:f6c6c690-af11-33eb-9c9b-d5bd3291e9c8
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Premier League - Manchester City - Hull City
+UID:8cc30888-bf6c-32da-8895-9c894db3b9c3
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Premier League - Bournemouth - Coventry City
+UID:5c813cf4-b602-3aea-b90c-e34be5f1e840
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T151500Z
+DTEND:20261219T171500Z
+SUMMARY:Liga EA Sports - Valencia - Espanyol
+UID:6652b059-cf29-3777-9748-74420c930b7f
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T151500Z
+DTEND:20261219T171500Z
+SUMMARY:Liga Hypermotion - AD Ceuta - Eibar
+UID:78e55b08-e777-3e4a-af04-bf34f08f4aab
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:Primera Federación - Alcorcón - Rayo Majadahonda
+UID:bf1c58c0-af9d-348b-9959-962fb2bccd71
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:Primera Federación - Real Zaragoza - Hércules
+UID:cea6e8a1-14d2-3991-996d-8d0713d4fa3a
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Serie A Italia - A.C. Milan - Como 1907
+UID:2df99915-19a3-3441-be7e-b7fde6eb52b9
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Bundesliga - RB Leipzig - Borussia Dortmund
+UID:e5ccd9ec-9a75-3c1e-8bfd-1f477091c427
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liga EA Sports - Osasuna - Villarreal
+UID:53d2839f-c2c4-3844-9db0-635e8d6459fb
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liga Hypermotion - Real Sociedad B - Córdoba
+UID:51e6af60-001e-3e10-bc13-b5fe32ac8904
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liga Hypermotion - Burgos C.F. - Girona
+UID:a917e5b1-89ad-3499-8830-bfcf4ae7a129
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Premier League - Liverpool - Tottenham
+UID:10c4df20-c4f5-3a3c-8cc7-7658925948f9
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T174500Z
+DTEND:20261219T194500Z
+SUMMARY:Primera Federación - Cacereño - C.D. Coria
+UID:3e92b236-0289-39af-98ec-ab8c721a57c2
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T174500Z
+DTEND:20261219T194500Z
+SUMMARY:Primera Federación - Jaén - Juv. Torremolinos
+UID:2594496d-ec89-3c09-8333-4638c9967f45
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T174500Z
+DTEND:20261219T194500Z
+SUMMARY:Primera Federación - UD Ourense - Deportivo Fabril
+UID:314d4fb0-bc1f-3986-ac48-e8dfb49f25e5
+X-ALT-DESC:<html><body><ul><li>Open: TVG</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- Open: TVG\n- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T174500Z
+DTEND:20261219T194500Z
+SUMMARY:Primera Federación - Cultural Leonesa - Real Avilés
+UID:b5227a99-41fd-36e5-800c-aa96108ced7c
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Copa de la Reina - C.D. Argual - Real Madrid Fem.
+UID:00f81218-80ff-38a2-a2f9-0c4eade9a7c8
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T194500Z
+DTEND:20261219T214500Z
+SUMMARY:Serie A Italia - Roma - Juventus
+UID:e1cf98a6-73bc-3bd3-ad0e-1966f9c215da
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Liga EA Sports - Barcelona - Real Sociedad
+UID:0ba4a7c1-08e0-304f-bebe-750ff07211ca
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Liga Hypermotion - Almería - Valladolid
+UID:1d58fe13-3f02-3d21-9b12-c28c1881b2e0
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: Orange Fútbol 2</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fútb
+ ol 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Primera Federación - Lugo - Barakaldo
+UID:975bd0fe-375e-36f1-9b95-adf642d55265
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></bo
+ dy></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
  : Primera Federación
 END:VEVENT

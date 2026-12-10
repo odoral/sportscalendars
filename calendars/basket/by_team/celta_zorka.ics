@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,23 +16,21 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261206T043239Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - Celta Zorka
-UID:dea6c38b-cca7-3e83-b3ae-53b32a545892
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 2</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T043239Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Liga Femenina Endesa - Celta Zorka - Spar Girona
 UID:57de5c46-756d-3741-a744-c7512fa14e2b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Liga Femenina Endesa - Celta Zorka - Perfumerías Avenida
+UID:2b9e2dd9-5c4b-3edf-b60b-6ce10dd4ef92
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR
