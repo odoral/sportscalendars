@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,53 +16,63 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T003000Z
 DTEND:20261211T023000Z
 SUMMARY:NBA - Brooklyn Nets - New Orleans Pelicans
 UID:18bf1e90-e938-33fe-b544-b0ae1f97081a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:NBA - Los Angeles Lakers - New Orleans Pelicans
 UID:6e5bf49a-4089-3e2a-9492-6f39dc70122d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042430Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - New Orleans Pelicans - New York Knicks
 UID:970eeb83-dab8-39e3-a45f-a2b605599273
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - New Orleans Pelicans - Sacramento Kings
+UID:f0e88215-fa06-395e-a660-2ac0f002b0d6
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

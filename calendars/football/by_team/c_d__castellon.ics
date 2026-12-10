@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,37 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Hypermotion - C.D. Castellón - Eibar
-UID:da3f4441-75ea-3113-81e9-5aafda7d18f9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion 3</li>\n<li>PPV: LaLiga TV Multi 4</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion 3\n- PPV: LaLiga TV
-  Multi 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga Hypermotion - Córdoba - C.D. Castellón
 UID:c18de966-a9ca-35ec-83f2-93590fd3cae5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  LaLiga TV Hypermotion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body>
- </html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Copa del Rey - C.D. Castellón - Albacete
 UID:d9ab53f5-a3e3-3719-aa28-a19307126a88
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar+</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar+</li></ul></body></html>
 DESCRIPTION:- PPV: Movistar+
 END:VEVENT
 END:VCALENDAR

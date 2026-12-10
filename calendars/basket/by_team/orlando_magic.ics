@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,53 +16,73 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Orlando Magic - Chicago Bulls
 UID:a67962da-2ea7-33a1-a204-f9d6aeb06a32
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:NBA - Philadelphia 76ers - Orlando Magic
 UID:71d22d53-ba71-38b0-984f-77371af2da1c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Orlando Magic - Philadelphia 76ers
 UID:6d1c7d04-4bd3-3f3f-985e-4eace13e5a85
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Orlando Magic - Philadelphia 76ers
 UID:6d1c7d04-4bd3-3f3f-985e-4eace13e5a85
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Orlando Magic - Cleveland Cavaliers
 UID:7d7d87d8-15fe-3e2d-8438-387f5adf6040
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Brooklyn Nets - Orlando Magic
+UID:bd9f6304-3b03-3bac-8c8f-4bb3a52bae25
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Brooklyn Nets - Orlando Magic
+UID:bd9f6304-3b03-3bac-8c8f-4bb3a52bae25
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

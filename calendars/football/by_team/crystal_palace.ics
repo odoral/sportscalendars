@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,23 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261206T164004Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Europa League - Jagiellonia Bialystok - Crystal Palace
 UID:3fa02ed7-2436-3a1c-92ec-ebf6d208fe27
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Liga de Campeone
- s 3</li>\n<li>PPV: M+ Liga de Campeones 7</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones 3</li>\n<li>PPV:
+  M+ Liga de Campeones 7</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Liga de Campeones 3\n- PPV: M+ Liga de Campeones 7
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T164004Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Premier League - Crystal Palace - Manchester United
 UID:529f3224-6c12-3073-9c94-b66c57bc77ea
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 END:VCALENDAR

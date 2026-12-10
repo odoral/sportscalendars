@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,115 +16,138 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga EA Sports - Rayo Vallecano - Athletic Club
-UID:d3ea8958-456b-3877-bf52-3d2417c8a720
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Multi 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
 SUMMARY:Liga EA Sports - Elche - Sevilla
 UID:05042d78-ce3f-3eda-8bc0-55affa8cc9f1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:Liga EA Sports - Levante - Alavés
 UID:e80a1047-80ed-323b-b674-df0f235b4497
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: M+ LaLiga</li></u
+ l></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T151500Z
 DTEND:20261212T171500Z
 SUMMARY:Liga EA Sports - Villarreal - Rayo Vallecano
 UID:3af7809a-b4fa-3e4a-863e-3a47e2c0b510
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Liga EA Sports - Málaga - Barcelona
 UID:42883226-9878-3e47-bb74-32d59e647323
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Liga EA Sports - Betis - Racing de Santander
 UID:798ee3f8-60d6-31ba-996c-7fc22e94c87a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Liga EA Sports - Atlético de Madrid - Valencia
 UID:7ae19653-46ed-3172-bf85-093d81da7de6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
 SUMMARY:Liga EA Sports - Deportivo - Athletic Club
 UID:13cf5182-781c-3e44-ba52-59ebcb59c21e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li
- >PPV: Movistar Plus+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></ht
- ml>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
+ s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
   1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga EA Sports - Real Sociedad - Getafe
 UID:6b6a85a8-28ea-3244-9e05-0613f059ba0f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Liga EA Sports - Real Madrid - Osasuna
 UID:794a5906-a339-36d1-bb1b-e3fea9a86fc8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li>\
+ n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Multi 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201131Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
 SUMMARY:Liga EA Sports - Espanyol - Celta
 UID:cca275f6-5760-37be-b741-a1c49521cfb5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN LaLiga</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
+SUMMARY:Liga EA Sports - Sevilla - Racing de Santander
+UID:90607482-b4cc-3586-9e80-efe67a14db7e
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
+ /ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T151500Z
+DTEND:20261219T171500Z
+SUMMARY:Liga EA Sports - Valencia - Espanyol
+UID:6652b059-cf29-3777-9748-74420c930b7f
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liga EA Sports - Osasuna - Villarreal
+UID:53d2839f-c2c4-3844-9db0-635e8d6459fb
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111026Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Liga EA Sports - Barcelona - Real Sociedad
+UID:0ba4a7c1-08e0-304f-bebe-750ff07211ca
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga
 END:VEVENT
 END:VCALENDAR

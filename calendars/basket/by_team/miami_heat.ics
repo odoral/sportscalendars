@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,43 +16,53 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T003000Z
 DTEND:20261211T023000Z
 SUMMARY:NBA - Miami Heat - Cleveland Cavaliers
 UID:c73520d0-a179-32c0-8adb-1091f27309c3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:NBA - Miami Heat - New York Knicks
 UID:5f372786-7b61-3e2d-919f-2bb9c9963ee9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li>\n<li>PPV: NBA League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Chicago Bulls - Miami Heat
 UID:53d63674-c362-386c-abd9-2a72448bef9c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T195140Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Miami Heat
 UID:2d1fb5f9-6d66-35ca-96bc-619c74575c6f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Miami Heat - Los Angeles Clippers
+UID:530c3399-9d50-37e5-926f-cb29e15fcc02
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,33 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga F - Sevilla FC Fem. - Granada Fem.
-UID:eb015b3b-5650-3102-a64a-a7cefb0878d4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Liga F - RCD Espanyol Fem. - Sevilla FC Fem.
 UID:dcb1293d-2c5d-337c-bfe5-1edc1af84720
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Esport3 (Web)</li>\n<li>Open: rtve P
+ lay</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 4</li></ul></body></html>
+DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN\n- PPV:
+  DAZN 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Copa de la Reina - FC Badalona Women - Sevilla FC Fem.
 UID:67b5d076-61f3-3646-8eab-f926d4e80280
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport 3</li></ul>
- </body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3
 END:VEVENT
 END:VCALENDAR

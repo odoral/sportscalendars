@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,127 +16,96 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:Liga F - Deportivo Abanca - Real Sociedad F.
-UID:43e595ff-cd06-37e4-b26f-c223e7877aa8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
- /body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
- AZN 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga F - Eibar Fem. - Logroño United
-UID:1fb3518a-6c80-3b98-b27d-79f1298b60d4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN 2</li>\n<li>PPV: M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga F - Sevilla FC Fem. - Granada Fem.
-UID:eb015b3b-5650-3102-a64a-a7cefb0878d4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN 1
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
 SUMMARY:Liga F - Madrid C.F.F. - FC Badalona Women
 UID:6483801d-2ad3-35bc-8dfb-54dc6913a55e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: Teledeporte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</l
- i></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Esport3 (Web)</li>\n<li>Open: Telede
+ porte</li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></ht
+ ml>
 DESCRIPTION:- Open: Esport3 (Web)\n- Open: Teledeporte\n- Open: rtve Play
  \n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Liga F - Valencia Féminas - Barcelona Femenino
 UID:c8385d76-c8f4-34be-a1b8-5b01d74b31c5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos 3
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li>\n<li>
+ PPV: M+ Vamos 3</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261212T193000Z
 DTEND:20261212T213000Z
 SUMMARY:Liga F - Alavés Fem. - Real Madrid Fem.
 UID:3d967a0e-61d3-35d8-81ba-0e630f1de01b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Teledeporte</li>\n
- <li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
+ AZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga F - Real Sociedad F. - At. Madrid Fem.
 UID:0688a2e8-d910-3305-a421-6a8701c5faa9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  Movistar Plus+</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: Movistar Plus+
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li>\n<li>
+ PPV: Movistar Plus+</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga F - Granada Fem. - Athletic Club Fem.
 UID:8d00a324-0cc6-36aa-a016-83d7d13a6999
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Liga F - RCD Espanyol Fem. - Sevilla FC Fem.
 UID:dcb1293d-2c5d-337c-bfe5-1edc1af84720
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: Esport3 (Web)</li>\n<li>Open: rtve P
+ lay</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN 4</li></ul></body></html>
+DESCRIPTION:- Open: Esport3 (Web)\n- Open: rtve Play\n- PPV: DAZN\n- PPV:
+  DAZN 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
 SUMMARY:Liga F - Costa Adeje Tenerife - Eibar Fem.
 UID:1eb8a7c6-e64e-3dc0-ad00-02587011ceab
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos 3</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos 3
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li>\n<li>
+ PPV: M+ Vamos 3</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Liga F - Logroño United - Deportivo Abanca
 UID:c794bb76-3c2f-356a-9536-6776f97e67d1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: rtve Play</li>\n<l
- i>PPV: DAZN</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li></
+ ul></body></html>
 DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T042422Z
+DTSTAMP:20261210T111026Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Liga F - Costa Adeje Tenerife - Alavés Fem.
 UID:ae2ccbba-0516-3726-9968-d0d6edb74331
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

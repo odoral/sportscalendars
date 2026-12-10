@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,43 +16,53 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Washington Wizards - Indiana Pacers
 UID:ba525f5f-387a-3e5c-9d8d-12af10ffbdbd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:NBA - Washington Wizards - Charlotte Hornets
 UID:122f0c79-0706-3c92-9108-448a91c864ca
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T003000Z
 DTEND:20261215T023000Z
 SUMMARY:NBA - Boston Celtics - Washington Wizards
 UID:27b9ff1b-ed2d-315d-a529-9d9cd5e9bbf5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261208T044217Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Boston Celtics - Washington Wizards
 UID:b0ffbe8e-6653-3bad-b876-66b1df09134f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Washington Wizards - New York Knicks
+UID:50cbbd30-7a4a-3c57-96d2-40afa64e1075
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 END:VCALENDAR

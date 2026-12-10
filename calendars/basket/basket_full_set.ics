@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,1532 +16,1569 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T000000Z
-DTEND:20261209T020000Z
-SUMMARY:NBA Cup - Atlanta Hawks - Boston Celtics
-UID:91354e21-e0c5-364b-96fb-6cf217db592f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Amazon Prime Video<
- /li>\n<li>PPV: NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T023000Z
-DTEND:20261209T043000Z
-SUMMARY:NBA Cup - Memphis Grizzlies - San Antonio Spurs
-UID:21add732-d820-31fe-b526-cbec67a766ae
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Amazon Prime Video<
- /li>\n<li>PPV: NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:Basketball Champions League - Trabzonspor MP - Rytas Vilnius
-UID:e2a7ed1a-e8e7-3000-889c-bf61283d147f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T173000Z
-DTEND:20261209T193000Z
-SUMMARY:Basketball Champions League - Hapoel Holon - KK Spartak Subotica
-UID:24429351-816a-3270-8901-57fa31fc4d83
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T173000Z
-DTEND:20261209T193000Z
-SUMMARY:FIBA Europe Cup - Zastal Zielona Góra - Bàsquet Girona
-UID:6e4cf94a-3417-3c19-82f7-ac58a6a5b047
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: FIBA YouTube</li></ul></body></html>
-DESCRIPTION:- Open: Esport3 (Web)\n- Open: FIBA YouTube
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Eurocup - Ratiopharm Ulm - Kids&Us Manresa
-UID:b5e54a9d-33b2-3528-8ed1-75879bb05b98
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>PPV: M+ Vamos</li></ul></body></html>
-DESCRIPTION:- Open: Esport3 (Web)\n- PPV: M+ Vamos
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Lointek Gernika
-UID:f4a68b52-5b94-3ea4-82ad-bb84635e3452
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: ETB1 ON</li>\n<li>
- Open: Siroko TV</li>\n<li>PPV: M+ Baloncesto 4</li></ul></body></html>
-DESCRIPTION:- Open: ETB1 ON\n- Open: Siroko TV\n- PPV: M+ Baloncesto 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga Femenina Endesa - Spar Girona - Perfumerías Avenida
-UID:7758a3ee-06ae-3890-bab6-3a94503f2577
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 2</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T180000Z
-DTEND:20261209T200000Z
-SUMMARY:Liga Femenina Endesa - Valencia Basket - IDK Euskotren
-UID:bc2942c7-b519-3fd2-bb2c-bbb245f569b4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 3</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T183000Z
-DTEND:20261209T203000Z
-SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Casademont Za
- ragoza
-UID:ec4f8f8b-c575-3484-9878-cd5040812b68
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>PPV: M+ Vamos 2</li></ul></body></html>
-DESCRIPTION:- Open: Aragón Play\n- PPV: M+ Vamos 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Basketball Champions League - Nanterre 92 - BC Sabah
-UID:ce4038ed-f3a5-3027-ab77-7311ae5c5278
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Basketball Champions League - Pallacanestro Varese - Bamberg Bask
- ets
-UID:bc64fb47-8174-3ee9-a887-4aff3f581971
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga Endesa - MoraBanc Andorra - Casademont Zaragoza
-UID:6b6d229c-dc82-3f33-a247-d6813255269a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN Baloncesto</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T190000Z
-DTEND:20261209T210000Z
-SUMMARY:Liga Femenina Endesa - C.B. Jairis - CAB Estepona
-UID:058e352d-1016-335d-9880-bbbd4272e26a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>Open: Teledeporte</li>\n<li>Open: rtve Play</li>\n<li>PPV: M+ Balonces
- to 5</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play\n- 
- PPV: M+ Baloncesto 5
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T193000Z
-DTEND:20261209T213000Z
-SUMMARY:Eurocup - San Pablo Burgos - Aris Salónica
-UID:f29467fd-28f2-3194-9f08-91614764122b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li><
- /ul></body></html>
-DESCRIPTION:- PPV: M+ Baloncesto
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Femenina Endesa - Ensino Lugo - Baloncesto Leganés
-UID:8c2d654b-56c6-3d80-aefb-13abfc056b07
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 3</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 3
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - Celta Zorka
-UID:dea6c38b-cca7-3e83-b3ae-53b32a545892
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 2</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261209T200000Z
-DTEND:20261209T220000Z
-SUMMARY:Liga Femenina Endesa - Cadi La Seu - BAXI Ferrol
-UID:f89fdbdc-cdab-3575-b883-80b078a58fef
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>PPV: M+ Baloncesto 4</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T174500Z
 DTEND:20261210T194500Z
 SUMMARY:Euroliga - Fenerbahçe S.K. - Anadolu Efes Istanbul
 UID:273a6864-b97a-346c-b342-3c2ce05f4ee2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 3</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 3</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T180000Z
 DTEND:20261210T200000Z
 SUMMARY:Euroliga - Zalgiris Kaunas - Baskonia
 UID:e2d6fa08-d367-3d47-8936-d3903ad7186b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 2</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 2</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T184500Z
 DTEND:20261210T204500Z
 SUMMARY:Euroliga - Hapoel Tel Aviv B.C. - ASVEL Lyon-Villeurbanne
 UID:89c9b7b6-8895-3f18-9bf8-a3f7f1f6a058
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 5</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 5</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T190000Z
 DTEND:20261210T210000Z
 SUMMARY:Liga Endesa - Río Breogán - Bilbao Basket
 UID:4c558531-77f9-3234-a1f7-acfb43c8763a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN Baloncesto</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T193000Z
 DTEND:20261210T213000Z
 SUMMARY:Euroliga - Valencia Basket - Crvena Zvezda MTS Belgrade
 UID:2c006983-5fb1-3782-9aae-e306a7f1c8f3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
- /body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Vamos
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T193000Z
 DTEND:20261210T213000Z
 SUMMARY:Euroliga - AX Olimpia Milano - FC Bayern Basketball
 UID:549928b9-4856-3994-9f96-4d5e0dcb9853
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 4</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 4</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T194500Z
 DTEND:20261210T214500Z
 SUMMARY:Euroliga - Paris Basketball - Real Madrid Baloncesto
 UID:0d689305-8078-3222-9b00-64e2c34a55f4
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
 SUMMARY:Liga Endesa - UCAM Murcia C.B. - Unicaja Málaga
 UID:f7c64ec4-b3c0-3ac6-a470-9baabd616de9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  DAZN Baloncesto 2</li>\n<li>PPV: M+ Vamos 2</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li>\n<li>PPV: M+ Vamos 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2\n- PPV: M+ Vamos 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Washington Wizards - Indiana Pacers
 UID:ba525f5f-387a-3e5c-9d8d-12af10ffbdbd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Orlando Magic - Chicago Bulls
 UID:a67962da-2ea7-33a1-a204-f9d6aeb06a32
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:NBA - Charlotte Hornets - New York Knicks
 UID:78a44a89-00ca-3394-9c3c-27b61d55a22c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T003000Z
 DTEND:20261211T023000Z
 SUMMARY:NBA - Brooklyn Nets - New Orleans Pelicans
 UID:18bf1e90-e938-33fe-b544-b0ae1f97081a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T003000Z
 DTEND:20261211T023000Z
 SUMMARY:NBA - Miami Heat - Cleveland Cavaliers
 UID:c73520d0-a179-32c0-8adb-1091f27309c3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T010000Z
 DTEND:20261211T030000Z
 SUMMARY:NBA - Milwaukee Bucks - Toronto Raptors
 UID:ba847c24-6a68-3555-88ea-f10e6f7a9690
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T020000Z
 DTEND:20261211T040000Z
 SUMMARY:NBA - Phoenix Suns - Oklahoma C. Thunder
 UID:94a9f145-a0d4-38dc-a3d5-2cd28d3ce22c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:NBA - Sacramento Kings - Minnesota Timberwolves
 UID:e62445d8-cc56-38b5-b083-d7f1296cdaf6
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:NBA - Golden State Warriors - Denver Nuggets
 UID:3d9c8e00-1b9f-32f8-8e3a-375888a97091
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:NBA - Los Angeles Lakers - Utah Jazz
 UID:95801c9d-da4f-3084-bf2b-7258fe5f5716
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T033000Z
 DTEND:20261211T053000Z
 SUMMARY:NBA - Los Angeles Clippers - Houston Rockets
 UID:4270240f-d714-3b0e-a6cb-f893c108faff
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T160000Z
 DTEND:20261211T180000Z
 SUMMARY:Euroliga - Dubai Basketball - Besiktas JK Istanbul
 UID:c666c370-1c62-3e53-a9a2-cc3da17c26f5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 3</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 3</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
 SUMMARY:Liga Endesa - Bàsquet Girona - San Pablo Burgos
 UID:547f1bc9-00c1-3498-8d6c-4020abc587f2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto</
+ li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T191500Z
 DTEND:20261211T211500Z
 SUMMARY:Euroliga - Panathinaikos B.C. - Olympiacos Piraeus
 UID:7fc6896f-2f02-3c18-b2d4-4721de468600
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 2</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 2</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:Euroliga - Virtus Bologna - Maccabi Tel Aviv BC
 UID:4137ecdd-ce4d-3d8d-9cd2-8b5658a6b094
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto 4</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto 4</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: M+ Baloncesto 4
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T194500Z
 DTEND:20261211T214500Z
 SUMMARY:Euroliga - KK Partizan Beograd - Barça Basket
 UID:a623065a-015d-30b9-944d-998fec565936
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li>\
- n<li>PPV: Movistar Plus+</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li>\n<li>PPV: Movistar
+  Plus+</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Baloncesto\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
 SUMMARY:Liga Endesa - La Laguna Tenerife - Kids&Us Manresa
 UID:c82a4a4b-d78c-3ee5-8729-9097022a7e3a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
 SUMMARY:Primera FEB - Súper Agropal Palencia - Gipuzkoa Basket
 UID:9322f5a2-431c-369c-8790-4ac95338735e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:NBA Cup - San Antonio Spurs - Boston Celtics
+UID:b42a0f3d-43f5-3569-b47c-00135cc4a26d
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Primera FEB - Partizan Fuenlabrada - Oviedo Baloncesto
 UID:67afd5b7-1886-36fa-810d-e44525fb13a8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Primera FEB - Córdoba CB - C.B. Tizona
 UID:f879b45a-b8cd-3eb7-ac4d-f5a41667bdac
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:Primera FEB - Albacete Basket - Coviran Granada
 UID:cd44e312-510d-3a2f-8b5d-2036e3008823
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:Primera FEB - G.A. Cantabria - C.B. Zamora
 UID:2ec0d0ad-901f-3196-80e2-b1ad1904a7e3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T183000Z
 DTEND:20261212T203000Z
 SUMMARY:Primera FEB - Hestia Menorca - Club Ourense Baloncesto
 UID:b57fa3fc-99d4-3fa6-a405-9f9f07f1dd0e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Movistar Estudiantes
 UID:5774e8d2-9222-3896-aa4c-819f4fa66ef8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>Open: Teledeporte</li>\n<li>Open: rtve Play</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Primera FEB - Dreamland Gran Canaria - Fibwi Palma
 UID:dd065fd7-6912-345e-b33b-61b0a727a4ce
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Liga Endesa - Río Breogán - Real Madrid Baloncesto
 UID:e84e6cf6-f153-3926-b41e-b5cf5ca1713c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto</
+ li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:NBA - Memphis Grizzlies - Milwaukee Bucks
 UID:895eaede-cc7c-356e-b60e-3a19e4996751
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:NBA - Washington Wizards - Charlotte Hornets
 UID:122f0c79-0706-3c92-9108-448a91c864ca
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:NBA - Philadelphia 76ers - Orlando Magic
 UID:71d22d53-ba71-38b0-984f-77371af2da1c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:NBA - Cleveland Cavaliers - Golden State Warriors
 UID:64e78499-989d-3462-b2aa-4555a4d8aa6f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:NBA - Miami Heat - New York Knicks
 UID:5f372786-7b61-3e2d-919f-2bb9c9963ee9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li>\n<li>PPV: NBA League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:NBA - Phoenix Suns - Minnesota Timberwolves
 UID:f31bcdda-98f0-3853-9497-f60162440252
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T023000Z
 DTEND:20261213T043000Z
 SUMMARY:NBA - Utah Jazz - Denver Nuggets
 UID:424c8c1a-7fd6-32b0-891c-179454471b32
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T023000Z
 DTEND:20261213T043000Z
 SUMMARY:NBA - Utah Jazz - Denver Nuggets
 UID:424c8c1a-7fd6-32b0-891c-179454471b32
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
 SUMMARY:NBA - Portland Trail Blazers - Atlanta Hawks
 UID:c83d94c5-ab81-3e9c-a3df-3ec45da06969
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Endesa - Joventut Badalona - Monbus Obradoiro
 UID:66ac152e-1583-3ad9-aa46-50d6e1cd5f82
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: TV3</li>\n<li>Open
- : TVG</li>\n<li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- Open: TV3\n- Open: TVG\n- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>Open: TV3</li>\n<li>Open: TVG</li>\n<li>PP
+ V: DAZN</li>\n<li>PPV: DAZN Baloncesto</li></ul></body></html>
+DESCRIPTION:- Open: TV3\n- Open: TVG\n- PPV: DAZN\n- PPV: DAZN Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Endesa - Bilbao Basket - Casademont Zaragoza
 UID:15ca6909-929e-3bd2-a695-10b3093fcd68
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>Open: Aragón TV</li>\n<li>PPV: DAZN</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón T
+ V</li>\n<li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - IDK Euskotren - C.B. Jairis
 UID:5b8350c0-19d1-38ae-8095-144a4f3de280
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Baloncesto</li>\
- n<li>PPV: M+ Vamos 3</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li>\n<li>PPV: M+ Vamos
+  3</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Baloncesto\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - Perfumerías Avenida - Azulmarino Basket Ma
  llorca
 UID:66bb4135-f2f5-315d-8213-91cfb3496c47
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
-DESCRIPTION:- Open: Siroko TV
+X-ALT-DESC:<html><body><ul><li>Open: IB3</li>\n<li>Open: Siroko TV</li></
+ ul></body></html>
+DESCRIPTION:- Open: IB3\n- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - Lointek Gernika - CAB Estepona
 UID:c0662d33-8b4d-3ac9-b891-e85187de7f5d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:Liga Endesa - Basquet Coruña - Baskonia
+UID:1dcf7706-a34a-3387-9e29-b4eb0c9a174b
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li>\n<li>PPV: M+ Vamos</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2\n- PPV: M+ Vamos
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Liga Endesa - iLERNA Lleida - Unicaja Málaga
 UID:38585f94-028a-3579-a6fe-34e7eb41bedd
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 3
+ </li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Liga Femenina Endesa - Cadi La Seu - Casademont Zaragoza
 UID:7580cb32-da72-320b-a14c-c2c5ff14adb1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Aragón Play</li>\n
- <li>Open: Siroko TV</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Siroko T
+ V</li></ul></body></html>
 DESCRIPTION:- Open: Aragón Play\n- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Liga Femenina Endesa - Celta Zorka - Spar Girona
 UID:57de5c46-756d-3741-a744-c7512fa14e2b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Primera FEB - Caja 87 - HLA Alicante
 UID:c365ef25-2213-3b39-b13c-cd8051a38dd1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T153000Z
 DTEND:20261213T173000Z
 SUMMARY:Liga Endesa - MoraBanc Andorra - UCAM Murcia C.B.
 UID:0a85860f-106c-3ea0-9744-3446145c13c2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto</
+ li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
-SUMMARY:Liga Endesa - Basquet Coruña - Baskonia
-UID:1dcf7706-a34a-3387-9e29-b4eb0c9a174b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  M+ Vamos</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos
+DTSTAMP:20261210T111032Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Primera FEB - Palmer Mallorca Palma - Movistar Estudiantes
+UID:e05643f2-9867-33f2-b043-e046146d7bef
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
+DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Liga Endesa - La Laguna Tenerife - Bàsquet Girona
 UID:da5ba56a-5462-3c4d-8b15-3d2f3b305576
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Liga Endesa - Kids&Us Manresa - Valencia Basket
 UID:c749501a-5dc8-3ae3-aa18-80110ec7afb8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 3
+ </li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261213T170000Z
-DTEND:20261213T190000Z
-SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Valencia Basket
-UID:5f1ce0b9-483c-3d8d-85ab-fb1f9e78b732
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li></ul
- ></body></html>
-DESCRIPTION:- Open: Siroko TV
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Liga Femenina Endesa - BAXI Ferrol - Ensino Lugo
 UID:5e00107f-c0b2-331e-bf9d-11df1ba70de1
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Siroko TV</li>\n<l
- i>Open: Teledeporte</li>\n<li>Open: rtve Play</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261213T170000Z
-DTEND:20261213T190000Z
-SUMMARY:Primera FEB - Palmer Mallorca Palma - Movistar Estudiantes
-UID:e05643f2-9867-33f2-b043-e046146d7bef
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
-DESCRIPTION:- PPV: BalONcesto TV
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Liga Endesa - San Pablo Burgos - Barça Basket
 UID:ecc80e81-12ce-30dc-a38b-6fec9789067b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  Movistar Plus+</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: Movistar Plus+
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto</
+ li>\n<li>PPV: Movistar Plus+</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto\n- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Valencia Basket
+UID:5f1ce0b9-483c-3d8d-85ab-fb1f9e78b732
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:NBA - Brooklyn Nets - Boston Celtics
 UID:175e87ba-ab03-3497-b13a-520b52d55192
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN Baloncesto 2
+ </li>\n<li>PPV: NBA League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN Baloncesto 2\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:NBA - Oklahoma C. Thunder - Toronto Raptors
 UID:a8fa5804-24be-34b8-95ff-102dd1c6b17c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Amazon Prime Video<
- /li>\n<li>PPV: NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
 DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:NBA - Indiana Pacers - Detroit Pistons
 UID:99c70f40-6cab-3838-844f-2d0d056e65c3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:NBA - Chicago Bulls - Houston Rockets
 UID:6f9f2142-6ff5-33dd-ad79-fa9c9a01ca11
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:NBA - San Antonio Spurs - Los Angeles Clippers
 UID:a2c0f48c-33e1-3399-8ad0-7e692ea9d659
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:NBA - San Antonio Spurs - Los Angeles Clippers
 UID:a2c0f48c-33e1-3399-8ad0-7e692ea9d659
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:NBA - Sacramento Kings - New Orleans Pelicans
 UID:01a298da-3d5f-3cff-aaee-19a8bd1a7d5b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Orlando Magic - Philadelphia 76ers
 UID:6d1c7d04-4bd3-3f3f-985e-4eace13e5a85
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Orlando Magic - Philadelphia 76ers
 UID:6d1c7d04-4bd3-3f3f-985e-4eace13e5a85
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Detroit Pistons - Brooklyn Nets
 UID:c59f0747-f96f-318e-9a1a-096650878665
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:NBA - Charlotte Hornets - Toronto Raptors
 UID:ffd09418-9841-357d-8f1d-1746e93d62b9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T003000Z
 DTEND:20261215T023000Z
 SUMMARY:NBA - Boston Celtics - Washington Wizards
 UID:27b9ff1b-ed2d-315d-a529-9d9cd5e9bbf5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Golden State Warriors
 UID:9f592c56-32de-3a31-a43f-e8499f7b70e8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Dallas Mavericks - Milwaukee Bucks
 UID:65d5c709-a02d-34a4-b302-3ec2f7c61931
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Golden State Warriors
 UID:9f592c56-32de-3a31-a43f-e8499f7b70e8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T010000Z
 DTEND:20261215T030000Z
 SUMMARY:NBA - Chicago Bulls - Miami Heat
 UID:53d63674-c362-386c-abd9-2a72448bef9c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T013000Z
 DTEND:20261215T033000Z
 SUMMARY:NBA - Houston Rockets - New York Knicks
 UID:585afd81-7ccb-3772-8a3c-69cb857e408c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T020000Z
 DTEND:20261215T040000Z
 SUMMARY:NBA - Utah Jazz - Minnesota Timberwolves
 UID:d37377f7-7171-3b89-b5e2-b7e3d2aa9358
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T020000Z
 DTEND:20261215T040000Z
 SUMMARY:NBA - Phoenix Suns - Atlanta Hawks
 UID:5bfa0d0b-b459-30d7-a70d-6c378dd7b134
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:NBA - Los Angeles Lakers - New Orleans Pelicans
 UID:6e5bf49a-4089-3e2a-9492-6f39dc70122d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:Euroliga - Maccabi Tel Aviv BC - Zalgiris Kaunas
+UID:0dde20f6-a9d8-3d0a-b7c6-26cc2de93f22
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261215T171500Z
+DTEND:20261215T191500Z
+SUMMARY:Euroliga - Anadolu Efes Istanbul - KK Partizan Beograd
+UID:baaea6ce-9016-38f8-8495-2ee7ef314085
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T173000Z
 DTEND:20261215T193000Z
 SUMMARY:Basketball Champions League - Salon Vilpas Vikings - AEK B.C.
 UID:f8d554a8-1245-3962-89fc-905a4800f8c5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261215T173000Z
-DTEND:20261215T193000Z
-SUMMARY:Euroliga - Anadolu Efes Istanbul - KK Partizan Beograd
-UID:baaea6ce-9016-38f8-8495-2ee7ef314085
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261215T174500Z
-DTEND:20261215T194500Z
-SUMMARY:Euroliga - Fenerbahçe S.K. - Hapoel Tel Aviv B.C.
-UID:2b842683-e338-390a-b00e-13d0d5ad206f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:Copa España - CB Sant Antoni - HLA Alicante
 UID:513f0cfc-fbc6-3a92-b29c-118f6931de5a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Basketball Champions League - Reggio Emilia - Unicaja Málaga
 UID:64597c61-dc96-3d54-9452-acf300efe302
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Basketball Champions League - Legia Warszawa BC - Cibona Zagreb
 UID:c4ff0715-2e83-385c-aa07-018b432d2792
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Basketball Champions League - Strasbourg IG - Galatasaray Basketb
  ol
 UID:adae2934-5b11-30cc-ab30-9f30d2c9cb07
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261215T191500Z
+DTEND:20261215T211500Z
+SUMMARY:Euroliga - Fenerbahçe S.K. - Hapoel Tel Aviv B.C.
+UID:2b842683-e338-390a-b00e-13d0d5ad206f
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Eurocup - Kids&Us Manresa - Bahçesehir Koleji
 UID:2ad00fad-c9cc-3535-91cf-86be0f7cfc31
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Euroliga - Virtus Bologna - ASVEL Lyon-Villeurbanne
 UID:a132dd1c-6ab3-39b7-8dd5-1cdd846bf40f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Euroliga - Valencia Basket - Dubai Basketball
 UID:d54e800e-b6e2-3155-9287-b5dd88a0d940
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
- /body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Vamos
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
 SUMMARY:Euroliga - Real Madrid Baloncesto - FC Bayern Basketball
 UID:d9f8c8f2-bf30-3849-a96a-868e1b0b1fe3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
 SUMMARY:Euroliga - Paris Basketball - Olympiacos Piraeus
 UID:145f3c81-e72a-383e-b091-e96a486ab40d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261215T200000Z
-DTEND:20261215T220000Z
-SUMMARY:Euroliga - Maccabi Tel Aviv BC - Zalgiris Kaunas
-UID:0dde20f6-a9d8-3d0a-b7c6-26cc2de93f22
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T010000Z
 DTEND:20261216T030000Z
 SUMMARY:NBA - Cleveland Cavaliers - San Antonio Spurs
 UID:e5ef1459-7494-3a2d-bd47-85f33efde153
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T040000Z
 DTEND:20261216T060000Z
 SUMMARY:NBA - Portland Trail Blazers - Denver Nuggets
 UID:f8923c05-d138-3aff-a432-204cd4487c25
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Basketball Champions League - Falco Szombathely - Telenet Giants 
  Antwerp
 UID:a09805ce-0af1-3802-9d57-771e26170126
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Basketball Champions League - Kvis Pardubice - Juventus Utena
 UID:b6bc407d-49f0-350f-89c1-a22ab387903a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Euroliga - Besiktas JK Istanbul - AX Olimpia Milano
 UID:33fd8972-adad-35aa-92f3-7ad820a1dcd8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
 SUMMARY:Copa España - Palmer Mallorca Palma - Dreamland Gran Canaria
 UID:05d0c5f7-3f4e-3a6c-aa8e-5ac11489faed
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Basketball Champions League - Telekom Baskets Bonn - Joventut Bad
  alona
 UID:0c49e755-acdc-352a-9852-974b8b36045f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Copa España - C.B. Tizona - Movistar Estudiantes
 UID:3bd17309-f1d1-3890-a05a-15db622fd1b7
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Eurocup - Hapoel Jerusalem - San Pablo Burgos
 UID:2ba227b6-1c85-3678-a65d-0f3d2612678c
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:FIBA Europe Cup - Bàsquet Girona - Szolnoki Olaj
 UID:63b29b04-bc2d-3b1a-9afb-3bf616165a90
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
 SUMMARY:Euroliga - Panathinaikos B.C. - Crvena Zvezda MTS Belgrade
 UID:c08dbf58-825c-316c-be53-0e4c1a429ef5
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Basketball Champions League - FC Porto - Bnei Herzliya
 UID:abcdcaf3-8c18-3553-89fb-ae774ba945fa
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li></ul></bod
- y></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Copa España - UEMC Valladolid - G.A. Cantabria
 UID:3a576197-e143-3738-9c8f-2c6db03aa7ed
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Eurocup - Maxima Roma - La Laguna Tenerife
 UID:5cd04f5f-35d7-3d1a-87b3-ac4a122b821d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
- /body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Vamos
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Euroliga - Baskonia - Barça Basket
 UID:6aa4cc84-dfc1-3823-93ca-eec1fd1ec6c7
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar Plus+</li>
- </ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar Plus+</li></ul></body></html
+ >
 DESCRIPTION:- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Orlando Magic - Cleveland Cavaliers
 UID:7d7d87d8-15fe-3e2d-8438-387f5adf6040
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Indiana Pacers - Golden State Warriors
 UID:f4e15846-5f2d-3a90-95e3-267e1cd59744
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Boston Celtics - Washington Wizards
 UID:b0ffbe8e-6653-3bad-b876-66b1df09134f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Detroit Pistons - Phoenix Suns
 UID:76fb9602-d138-3bfc-b5d8-01bb30cc2260
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:NBA - Charlotte Hornets - Los Angeles Clippers
 UID:529120e2-c0f8-38ac-a364-6695dc7c41f8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T003000Z
 DTEND:20261217T023000Z
 SUMMARY:NBA - Brooklyn Nets - Dallas Mavericks
 UID:a459e2c8-daba-3aa8-86cb-9a790a6b8065
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T003000Z
 DTEND:20261217T023000Z
 SUMMARY:NBA - Toronto Raptors - San Antonio Spurs
 UID:6a86ba60-4d0c-3dec-ab50-29938c70d7e7
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Chicago Bulls - Utah Jazz
 UID:c9a84ea6-3e70-3149-9bcd-663ce89724d3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - New Orleans Pelicans - New York Knicks
 UID:970eeb83-dab8-39e3-a45f-a2b605599273
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Oklahoma C. Thunder - Sacramento Kings
 UID:004ab84d-163a-38d6-8811-6c04fbcb0e6e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:NBA - Memphis Grizzlies - Miami Heat
 UID:2d1fb5f9-6d66-35ca-96bc-619c74575c6f
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
 SUMMARY:NBA - Houston Rockets - Milwaukee Bucks
 UID:212b4646-ec87-330e-b244-3b6cefebdbe2
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T023000Z
 DTEND:20261217T043000Z
 SUMMARY:NBA - Minnesota Timberwolves - Los Angeles Lakers
 UID:8ac8c60f-7110-3362-9754-52849e324368
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261217T174500Z
-DTEND:20261217T194500Z
-SUMMARY:Euroliga - Fenerbahçe S.K. - Maccabi Tel Aviv BC
-UID:6c741c53-76a0-3dab-bbd7-63dbeceeee38
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Euroliga - Hapoel Tel Aviv B.C. - Zalgiris Kaunas
 UID:9f9ce081-4582-3604-b23a-d35a430ada97
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:Euroliga - Fenerbahçe S.K. - Maccabi Tel Aviv BC
+UID:6c741c53-76a0-3dab-bbd7-63dbeceeee38
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
 SUMMARY:Euroliga - ASVEL Lyon-Villeurbanne - Dubai Basketball
 UID:3a82f9e2-b759-32bf-ab10-23ce39adebdf
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261217T194500Z
 DTEND:20261217T214500Z
 SUMMARY:Euroliga - Real Madrid Baloncesto - Valencia Basket
 UID:75da9bbf-f147-33e2-b114-6e3e67fc6fc9
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: M+ Vamos</li></ul><
- /body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Vamos
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:NBA - Indiana Pacers - Portland Trail Blazers
 UID:74f4e202-4ccc-3761-af7e-ec11d22be6f8
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: NBA League Pass</li
- ></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
 DESCRIPTION:- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:NBA - Philadelphia 76ers - Dallas Mavericks
 UID:7eb06c16-865d-36fb-ac0b-35ee6fceadc3
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
 SUMMARY:NBA - Denver Nuggets - Atlanta Hawks
 UID:a33f96ca-7d26-3cd4-b128-feeea3f25234
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV:
-  NBA League Pass</li></ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: NBA League Pass</
+ li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: NBA League Pass
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T173000Z
 DTEND:20261218T193000Z
 SUMMARY:Euroliga - Anadolu Efes Istanbul - AX Olimpia Milano
 UID:65606b80-4620-3e60-9663-5fb03cd90b84
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
 SUMMARY:Euroliga - Olympiacos Piraeus - KK Partizan Beograd
 UID:491902d4-a6da-31b8-ae1c-1257b0ea0b1e
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
 SUMMARY:Euroliga - FC Bayern Basketball - Panathinaikos B.C.
 UID:48fc3a9f-5da5-33e4-b847-deb4d8f6504a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Euroliga - Baskonia - Paris Basketball
 UID:f6cd88c7-d90e-3729-93b2-38cfd279529a
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Euroliga - Crvena Zvezda MTS Belgrade - Besiktas JK Istanbul
 UID:f84578d4-025a-34cb-9a13-5ef3bbc9618d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul></ul></body></html>
+X-ALT-DESC:<html><body><ul></ul></body></html>
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
+DTSTAMP:20261210T111032Z
 DTSTART:20261218T194500Z
 DTEND:20261218T214500Z
 SUMMARY:Euroliga - Barça Basket - Virtus Bologna
 UID:8c383cdf-2231-39b6-988f-75eb8f3fbe87
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: Movistar Plus+</li>
- </ul></body></html>
+X-ALT-DESC:<html><body><ul><li>PPV: Movistar Plus+</li></ul></body></html
+ >
 DESCRIPTION:- PPV: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261209T201136Z
-DTSTART:20261218T194500Z
-DTEND:20261218T214500Z
-SUMMARY:Primera FEB - C.B. Tizona - Movistar Estudiantes
-UID:b71217f7-740c-3067-8f98-c260febf0c3b
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>PPV: BalONcesto TV</li><
- /ul></body></html>
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Miami Heat - Los Angeles Clippers
+UID:530c3399-9d50-37e5-926f-cb29e15fcc02
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Washington Wizards - New York Knicks
+UID:50cbbd30-7a4a-3c57-96d2-40afa64e1075
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:NBA - Charlotte Hornets - Oklahoma C. Thunder
+UID:b4499369-ead2-3b5d-bac7-0dc18cdd035c
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Brooklyn Nets - Orlando Magic
+UID:bd9f6304-3b03-3bac-8c8f-4bb3a52bae25
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Brooklyn Nets - Orlando Magic
+UID:bd9f6304-3b03-3bac-8c8f-4bb3a52bae25
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Boston Celtics - Utah Jazz
+UID:b3da400d-538a-3f02-a926-b13690c56db6
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Toronto Raptors - Golden State Warriors
+UID:a1c69533-c9ab-3e7e-81a2-96bcfe4741d7
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:NBA - Detroit Pistons - Cleveland Cavaliers
+UID:912c0428-8c60-36a9-85a7-b3541d6784cf
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - New Orleans Pelicans - Sacramento Kings
+UID:f0e88215-fa06-395e-a660-2ac0f002b0d6
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - Milwaukee Bucks - Phoenix Suns
+UID:02ded59b-a082-32e6-8802-ced1473eef66
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - Minnesota Timberwolves - Los Angeles Lakers
+UID:d5031ed0-7520-398a-a1f3-49afb897faf9
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - San Antonio Spurs - Chicago Bulls
+UID:ca73f948-c152-34bb-b634-ab5f32f0582b
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:NBA - Memphis Grizzlies - Houston Rockets
+UID:44fd3925-b94a-3a17-801b-b5658d088bb4
+X-ALT-DESC:<html><body><ul><li>PPV: NBA League Pass</li></ul></body></htm
+ l>
+DESCRIPTION:- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Liga Endesa - UCAM Murcia C.B. - San Pablo Burgos
+UID:ff14466d-e7ff-315d-b1ef-2376b669fbf7
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Liga Femenina Endesa - Casademont Zaragoza - BAXI Ferrol
+UID:09094dc5-2d82-3f05-9083-6020f9b6598f
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liga Femenina Endesa - C.B. Jairis - Kutxabank Araski
+UID:f2b78913-c721-3b04-8e08-49795914e20a
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Primera FEB - Partizan Fuenlabrada - Palmer Mallorca Palma
+UID:d4e3b74a-2c43-330a-b8ad-4db5e8d05a45
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
+DESCRIPTION:- PPV: BalONcesto TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Liga Femenina Endesa - Celta Zorka - Perfumerías Avenida
+UID:2b9e2dd9-5c4b-3edf-b60b-6ce10dd4ef92
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Liga Femenina Endesa - CAB Estepona - IDK Euskotren
+UID:336f2292-aba1-3210-aad5-30d96743c2dd
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Baloncesto
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Lointek Gerni
+ ka
+UID:547a47b9-dfd1-3d4b-aefb-dcf3bfc57aed
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Primera FEB - Club Ourense Baloncesto - Albacete Basket
+UID:f331aa53-6861-377d-b4c0-af8270c5df9a
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
+DESCRIPTION:- PPV: BalONcesto TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Primera FEB - Oviedo Baloncesto - Caja 87
+UID:6176a78b-a5a0-331f-8df4-d6dd8cbe8b6e
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
+DESCRIPTION:- PPV: BalONcesto TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T181500Z
+DTEND:20261219T201500Z
+SUMMARY:Liga Femenina Endesa - Ensino Lugo - Movistar Estudiantes
+UID:e8502587-689f-3e31-9b04-da0b645334bc
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T183000Z
+DTEND:20261219T203000Z
+SUMMARY:Liga Endesa - Unicaja Málaga - Joventut Badalona
+UID:cd6ee5ff-e6f0-3db9-ab41-069fa9078131
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: M+ Vamos</li></ul
+ ></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: M+ Vamos
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Liga Endesa - iLERNA Lleida - Río Breogán
+UID:7b868a7a-ad90-3c09-816c-b0c877af4f39
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T111032Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Primera FEB - Dreamland Gran Canaria - G.A. Cantabria
+UID:7d68d5b8-adfb-3e99-96e9-4c157be5452b
+X-ALT-DESC:<html><body><ul><li>PPV: BalONcesto TV</li></ul></body></html>
 DESCRIPTION:- PPV: BalONcesto TV
 END:VEVENT
 END:VCALENDAR
