@@ -16,19 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
-DTSTART:20261210T174500Z
-DTEND:20261210T194500Z
-SUMMARY:Europa League - O. Marsella - Celta
-UID:4ec77be2-2dde-3958-a976-754ee20680c3
-X-ALT-DESC:<html><body><ul><li>PPV: M+ Liga de Campeones</li>\n<li>PPV: M
- + Liga de Campeones 3</li>\n<li>PPV: Movistar Plus+</li></ul></body></ht
- ml>
-DESCRIPTION:- PPV: M+ Liga de Campeones\n- PPV: M+ Liga de Campeones 3\n-
-  PPV: Movistar Plus+
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045335Z
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
 SUMMARY:Liga EA Sports - Espanyol - Celta
@@ -36,5 +24,16 @@ UID:cca275f6-5760-37be-b741-a1c49521cfb5
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
  /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045335Z
+DTSTART:20261220T151500Z
+DTEND:20261220T171500Z
+SUMMARY:Liga EA Sports - Celta - Atlético de Madrid
+UID:792ce6d2-c483-3b62-aa98-4e550b0e5747
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
+ s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
+  1
 END:VEVENT
 END:VCALENDAR

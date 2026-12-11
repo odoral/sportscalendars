@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045335Z
 DTSTART:20261212T153000Z
 DTEND:20261212T173000Z
 SUMMARY:Liga F - Valencia Féminas - Barcelona Femenino
@@ -26,7 +26,7 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 2</li>\n<li>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 2\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045335Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:Women's Champions League - FC Bayern Fem. - Barcelona Femenino
@@ -34,5 +34,15 @@ UID:42d965de-bdab-342e-a9d7-b65460e02003
 X-ALT-DESC:<html><body><ul><li>Open: TV3</li>\n<li>PPV: Disney+</li></ul>
  </body></html>
 DESCRIPTION:- Open: TV3\n- PPV: Disney+
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045335Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Copa de la Reina - Logroño United - Barcelona Femenino
+UID:c1bae70b-c889-35ba-9a64-2dfe98466421
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

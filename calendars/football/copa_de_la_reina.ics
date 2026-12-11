@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045334Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Copa de la Reina - FC Badalona Women - Sevilla FC Fem.
@@ -25,11 +25,30 @@ X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045334Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Copa de la Reina - C.D. Argual - Real Madrid Fem.
 UID:00f81218-80ff-38a2-a2f9-0c4eade9a7c8
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
+ y</li></ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045334Z
+DTSTART:20261220T120000Z
+DTEND:20261220T140000Z
+SUMMARY:Copa de la Reina - Eibar Fem. - Costa Adeje Tenerife
+UID:3872eba8-0a09-3ad1-b559-b6e551498fac
+X-ALT-DESC:<html><body><ul><li>Open: TV Canaria</li></ul></body></html>
+DESCRIPTION:- Open: TV Canaria
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045334Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Copa de la Reina - Logroño United - Barcelona Femenino
+UID:c1bae70b-c889-35ba-9a64-2dfe98466421
 X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
  y</li></ul></body></html>
 DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play

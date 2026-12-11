@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045335Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Primera Federación - CD Extremadura - Arenas Club
@@ -25,5 +25,15 @@ X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
  b TV</li>\n<li>PPV: LaLiga TV Multi 3</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV: LaLiga TV M
  ulti 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045335Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Primera Federación - Arenas Club - Unionistas
+UID:0a9696b8-4e55-3a52-8749-e82a0dc41301
+X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
+ b TV</li></ul></body></html>
+DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR

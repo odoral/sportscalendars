@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261211T045341Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Endesa - Bilbao Basket - Casademont Zaragoza
@@ -26,7 +26,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón T
 DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- PPV: DAZN
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261211T045341Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:Liga Femenina Endesa - Cadi La Seu - Casademont Zaragoza
@@ -36,7 +36,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Siroko T
 DESCRIPTION:- Open: Aragón Play\n- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261211T045341Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:Liga Femenina Endesa - Casademont Zaragoza - BAXI Ferrol
@@ -44,5 +44,14 @@ UID:09094dc5-2d82-3f05-9083-6020f9b6598f
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
  e</li>\n<li>Open: rtve Play</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045341Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Liga Endesa - Casademont Zaragoza - Real Madrid Baloncesto
+UID:9eac1a3d-ae09-30bb-aa75-395c8159826c
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

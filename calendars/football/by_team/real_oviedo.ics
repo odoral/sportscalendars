@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111026Z
+DTSTAMP:20261211T045335Z
 DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Liga Hypermotion - Real Oviedo - Real Sociedad B
@@ -25,5 +25,16 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
  tion</li>\n<li>PPV: LaLiga TV Multi 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: LaLiga TV M
  ulti 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T045335Z
+DTSTART:20261220T151500Z
+DTEND:20261220T171500Z
+SUMMARY:Liga Hypermotion - Tenerife - Real Oviedo
+UID:3d36e2ba-eee3-328d-8dd9-658d3765797f
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: Orange Fútbol 2</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fútb
+ ol 2
 END:VEVENT
 END:VCALENDAR
