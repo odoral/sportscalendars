@@ -16,11 +16,21 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261212T190131Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:NBA Cup - San Antonio Spurs - Boston Celtics
 UID:b42a0f3d-43f5-3569-b47c-00135cc4a26d
+X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
+  League Pass</li></ul></body></html>
+DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T190131Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:NBA Cup - Boston Celtics - San Antonio Spurs
+UID:f7de1217-7345-3235-903f-3d8f8fa01707
 X-ALT-DESC:<html><body><ul><li>PPV: Amazon Prime Video</li>\n<li>PPV: NBA
   League Pass</li></ul></body></html>
 DESCRIPTION:- PPV: Amazon Prime Video\n- PPV: NBA League Pass
