@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261213T081514Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - IDK Euskotren - C.B. Jairis
@@ -26,12 +26,22 @@ X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li>\n<li>PPV: M+ Vamos
 DESCRIPTION:- PPV: M+ Baloncesto\n- PPV: M+ Vamos 3
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261213T081514Z
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:Liga Femenina Endesa - C.B. Jairis - Kutxabank Araski
 UID:f2b78913-c721-3b04-8e08-49795914e20a
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T081514Z
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+SUMMARY:Liga Femenina Endesa - Valencia Basket - C.B. Jairis
+UID:0b95baad-10e2-30cf-9700-7ae1f8d25783
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

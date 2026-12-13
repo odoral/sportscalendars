@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261213T081514Z
 DTSTART:20261213T110000Z
 DTEND:20261213T130000Z
 SUMMARY:Liga Femenina Endesa - Perfumerías Avenida - Azulmarino Basket Ma
@@ -27,7 +27,7 @@ X-ALT-DESC:<html><body><ul><li>Open: IB3</li>\n<li>Open: Siroko TV</li></
 DESCRIPTION:- Open: IB3\n- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261213T081514Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Lointek Gerni
@@ -35,5 +35,15 @@ SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Lointek Gerni
 UID:547a47b9-dfd1-3d4b-aefb-dcf3bfc57aed
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T081514Z
+DTSTART:20261222T190000Z
+DTEND:20261222T210000Z
+SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - Azulmarino Basket M
+ allorca
+UID:388a7925-9b9a-373e-bb79-5851a6f718b2
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Baloncesto</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Baloncesto
 END:VEVENT
 END:VCALENDAR
