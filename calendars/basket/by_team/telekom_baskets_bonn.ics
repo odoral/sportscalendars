@@ -16,12 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261210T111032Z
+DTSTAMP:20261215T171702Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Basketball Champions League - Telekom Baskets Bonn - Joventut Bad
  alona
 UID:0c49e755-acdc-352a-9852-974b8b36045f
+X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li>\n<li>Open: Teledeporte
+ </li>\n<li>Open: rtve Play</li>\n<li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- Open: Esport 3\n- Open: Teledeporte\n- Open: rtve Play\n- P
+ PV: DAZN
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T171702Z
+DTSTART:20261223T173000Z
+DTEND:20261223T193000Z
+SUMMARY:Basketball Champions League - FC Porto - Telekom Baskets Bonn
+UID:c0c2d0d9-6eb5-3ba4-9a6c-5ad851b7a825
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN
 END:VEVENT
