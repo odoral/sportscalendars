@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20261009T235635Z
+LAST-MODIFIED:20250121T082933Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,15 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261117T170914Z
-DTSTART:20261119T180000Z
-DTEND:20261119T200000Z
-SUMMARY:Copa de la Reina - Celta Fem. - RCD Espanyol Fem.
-UID:ee1672e2-66f3-3c6d-8ece-15a76744ae5d
-X-ALT-DESC;FMTTYPE=text/html:<html><body><ul><li>Open: Esport3 (Web)</li>
- \n<li>Open: Teledeporte</li>\n<li>Open: rtve Play</li></ul></body></html
- >
-DESCRIPTION:- Open: Esport3 (Web)\n- Open: Teledeporte\n- Open: rtve Play
- 
+DTSTAMP:20261218T100801Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Copa de la Reina - Celta Fem. - Granada Fem.
+UID:76542ad5-408b-3d17-8f6c-61f8c9698b55
+X-ALT-DESC:<html><body><ul><li>Open: RC Celta YouTube</li></ul></body></h
+ tml>
+DESCRIPTION:- Open: RC Celta YouTube
 END:VEVENT
 END:VCALENDAR
