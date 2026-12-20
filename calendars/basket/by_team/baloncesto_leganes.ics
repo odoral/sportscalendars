@@ -16,17 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261218T100808Z
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-SUMMARY:Liga Femenina Endesa - Spar Girona - Baloncesto Leganés
-UID:70f5beb7-cfa6-319a-a945-6040ca338d71
-X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Balonces
- to</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T100808Z
+DTSTAMP:20261220T023610Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - CAB Estepona
@@ -34,5 +24,15 @@ UID:42891f54-4cf0-3677-8811-8935a84a4d98
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Deportes
   3</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Deportes 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T023610Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Baloncesto Le
+ ganés
+UID:ad2ea612-f6d9-37c5-8974-6484ea267199
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
 END:VEVENT
 END:VCALENDAR

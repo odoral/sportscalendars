@@ -16,18 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261218T100808Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Lointek Gerni
- ka
-UID:547a47b9-dfd1-3d4b-aefb-dcf3bfc57aed
-X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Balonces
- to 2</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T100808Z
+DTSTAMP:20261220T023610Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:Liga Femenina Endesa - Lointek Gernika - IDK Euskotren
@@ -35,5 +24,14 @@ UID:139641cf-0425-3573-885d-2277b2631630
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Deportes
   2</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Deportes 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T023610Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:Liga Femenina Endesa - C.B. Jairis - Lointek Gernika
+UID:6db05c0c-5502-396f-8064-20fdd986502b
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
 END:VEVENT
 END:VCALENDAR

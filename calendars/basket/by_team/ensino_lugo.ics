@@ -16,17 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261219T094313Z
-DTSTART:20261219T153000Z
-DTEND:20261219T173000Z
-SUMMARY:Liga Femenina Endesa - Ensino Lugo - Movistar Estudiantes
-UID:e8502587-689f-3e31-9b04-da0b645334bc
-X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: TVG 2</li>
- \n<li>PPV: M+ Baloncesto 2</li></ul></body></html>
-DESCRIPTION:- Open: Siroko TV\n- Open: TVG 2\n- PPV: M+ Baloncesto 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261219T094313Z
+DTSTAMP:20261220T023610Z
 DTSTART:20261222T200000Z
 DTEND:20261222T220000Z
 SUMMARY:Liga Femenina Endesa - Ensino Lugo - Perfumerías Avenida
@@ -34,5 +24,14 @@ UID:afd7231a-1315-32c9-94ef-e2efe666fdb2
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Balonces
  to 3</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Baloncesto 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T023610Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:Liga Femenina Endesa - Celta Zorka - Ensino Lugo
+UID:bc861e69-7554-3e31-b4f5-ea756d839c6b
+X-ALT-DESC:<html><body><ul></ul></body></html>
+DESCRIPTION:
 END:VEVENT
 END:VCALENDAR
