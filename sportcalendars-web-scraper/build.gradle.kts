@@ -30,7 +30,7 @@ dependencies {
     implementation("org.slf4j:slf4j-api:2.0.20")
     implementation("com.google.guava:guava:33.8.0-jre")
     runtimeOnly("ch.qos.logback:logback-core:1.6.8")
-    runtimeOnly("ch.qos.logback:logback-classic:1.6.8")
+    runtimeOnly("ch.qos.logback:logback-classic:1.6.10")
 
     constraints {
         implementation("commons-beanutils:commons-beanutils:1.11.0") {
