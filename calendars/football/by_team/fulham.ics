@@ -16,27 +16,29 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261224T035312Z
+DTSTAMP:20261224T110057Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:Premier League - Fulham - Brighton
 UID:101266a2-e7c9-3d8e-aaf0-4081f4cbd4ee
-X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li></ul><
+ /body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T035312Z
+DTSTAMP:20261224T110057Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:Premier League - Fulham - Arsenal
 UID:83f42289-f316-3524-8b4a-819fe7c8af14
-X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: M+ Liga de Campeo
- nes</li>\n<li>PPV: Movistar Plus+</li></ul></body></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: M+ Liga de Campeones\n- PPV: Movistar Plu
- s+
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN 1</li>\n<li>
+ PPV: M+ Liga de Campeones</li>\n<li>PPV: Movistar Plus+</li></ul></body>
+ </html>
+DESCRIPTION:- PPV: DAZN\n- PPV: DAZN 1\n- PPV: M+ Liga de Campeones\n- PP
+ V: Movistar Plus+
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T035312Z
+DTSTAMP:20261224T110057Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:Premier League - Nottingham Forest - Fulham
