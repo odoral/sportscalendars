@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261224T110104Z
+DTSTAMP:20261225T033830Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - Baloncesto Le
@@ -25,5 +25,14 @@ UID:ad2ea612-f6d9-37c5-8974-6484ea267199
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Deportes
  </li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Deportes
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033830Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Casademont Zaragoza
+UID:3d879d33-3c6e-3fb9-b59e-a3e356049496
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR

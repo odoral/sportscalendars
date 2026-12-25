@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261224T110104Z
+DTSTAMP:20261225T033830Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:Liga Femenina Endesa - C.B. Jairis - Lointek Gernika
@@ -24,5 +24,15 @@ UID:6db05c0c-5502-396f-8064-20fdd986502b
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>PPV: M+ Deportes
   4</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- PPV: M+ Deportes 4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033830Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - C.B. Jairis
+UID:277b7b73-07ec-3e01-832b-943842736261
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

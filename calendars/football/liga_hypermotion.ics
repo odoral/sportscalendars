@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261224T110057Z
+DTSTAMP:20261225T033825Z
 DTSTART:20270102T130000Z
 DTEND:20270102T150000Z
 SUMMARY:Liga Hypermotion - Eibar - Real Sociedad B
@@ -26,7 +26,7 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T110057Z
+DTSTAMP:20261225T033825Z
 DTSTART:20270102T151500Z
 DTEND:20270102T171500Z
 SUMMARY:Liga Hypermotion - Girona - Sabadell
@@ -36,7 +36,7 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T110057Z
+DTSTAMP:20261225T033825Z
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 SUMMARY:Liga Hypermotion - Valladolid - Burgos C.F.
@@ -46,11 +46,63 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T110057Z
+DTSTAMP:20261225T033825Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:Liga Hypermotion - Granada C.F. - Almería
 UID:2b2b2043-199c-349d-bc7b-2cd9d14903dd
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: Orange Fútbol 2</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fútb
+ ol 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033825Z
+DTSTART:20270103T130000Z
+DTEND:20270103T150000Z
+SUMMARY:Liga Hypermotion - Córdoba - F.C. Andorra
+UID:b3bc6380-715f-3e67-a26d-52a8bac16ad0
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033825Z
+DTSTART:20270103T151500Z
+DTEND:20270103T171500Z
+SUMMARY:Liga Hypermotion - Cádiz - Albacete
+UID:9c4c0550-5893-3e42-9f0e-251ee454357a
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033825Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Liga Hypermotion - Real Oviedo - C.D. Castellón
+UID:532407c8-799c-37f9-9d61-b82050af11c8
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li>\n<li>PPV: Orange Fútbol 2</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fútb
+ ol 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033825Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Liga Hypermotion - Las Palmas - Tenerife
+UID:6a9dbec5-bddc-30ee-a44b-9329a4131074
+X-ALT-DESC:<html><body><ul><li>Open: TV Canaria</li>\n<li>PPV: DAZN</li>\
+ n<li>PPV: LaLiga TV Hypermotion</li></ul></body></html>
+DESCRIPTION:- Open: TV Canaria\n- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T033825Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Liga Hypermotion - Mallorca - Sporting de Gijón
+UID:e7157001-6e7c-3dca-8024-d51202b2337f
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
  tion</li>\n<li>PPV: Orange Fútbol 2</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fútb
