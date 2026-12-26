@@ -10,18 +10,16 @@ import net.fortuna.ical4j.model.property.XProperty;
 import org.apache.commons.lang3.time.DateUtils;
 import org.doral.sportcalendars.webscraper.model.calendar.Channel;
 import org.doral.sportcalendars.webscraper.model.calendar.SportEvent;
+import org.doral.sportcalendars.webscraper.model.calendar.SportEventIdentity;
 import org.doral.sportcalendars.webscraper.writer.exception.CalendarWriterException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
 import java.io.OutputStream;
-import java.nio.charset.StandardCharsets;
 import java.time.Instant;
-import java.time.ZoneOffset;
 import java.util.Comparator;
 import java.util.List;
-import java.util.UUID;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -75,19 +73,7 @@ public class ICal4jWriter implements ICalendarWriter {
     }
 
     private static Uid buildUid(SportEvent sportEvent) {
-        String identity = String.join("|",
-                normalized(sportEvent.getName()),
-                sportEvent.getStartTimestamp().toInstant()
-                        .atZone(ZoneOffset.UTC)
-                        .toLocalDate()
-                        .toString(),
-                normalized(sportEvent.getTeamA()),
-                normalized(sportEvent.getTeamB()));
-        return new Uid(UUID.nameUUIDFromBytes(identity.getBytes(StandardCharsets.UTF_8)).toString());
-    }
-
-    private static String normalized(String value) {
-        return value == null ? "" : value.trim();
+        return new Uid(SportEventIdentity.uid(sportEvent).toString());
     }
 
     private static Instant buildDateTime(java.util.Date timestamp) {
