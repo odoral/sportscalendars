@@ -2,9 +2,11 @@ package org.doral.sportcalendars.webscraper.runner;
 
 import org.doral.sportcalendars.webscraper.model.calendar.Calendar;
 import org.doral.sportcalendars.webscraper.model.readme.ReadmeItem;
+import org.doral.sportcalendars.webscraper.reducer.CalendarReducer;
 import org.doral.sportcalendars.webscraper.runner.exception.WebScraperAppException;
 import org.doral.sportcalendars.webscraper.site.BaloncestoHoyWebScraper;
 import org.doral.sportcalendars.webscraper.site.FutbolHoyWebScraper;
+import org.doral.sportcalendars.webscraper.site.ISiteWebScraper;
 import org.doral.sportcalendars.webscraper.site.exception.SiteWebScraperException;
 import org.doral.sportcalendars.webscraper.writer.ReadmeWriter;
 import org.doral.sportcalendars.webscraper.writer.exception.CalendarWriterException;
@@ -26,6 +28,8 @@ public class WebScraperApp extends AbstractBaseScraperCommand {
     public static final String FOOTBALL = "football";
     public static final String BASKET = "basket";
 
+    private final CalendarReducer calendarReducer = new CalendarReducer();
+
     @CommandLine.Option(names = {"-gr", "--generate-readme"}, required = false)
     protected boolean generateReadme;
 
@@ -37,7 +41,7 @@ public class WebScraperApp extends AbstractBaseScraperCommand {
     public List<ReadmeItem> parseFootball() {
         LOGGER.info("Running command football");
         try {
-            List<Calendar> calendars = new FutbolHoyWebScraper().parseCalendars();
+            List<Calendar> calendars = parseAndReduce(new FutbolHoyWebScraper());
             return writeCalendars(FOOTBALL, calendars);
         } catch (Exception e) {
             throw new RuntimeException(e);
@@ -48,11 +52,15 @@ public class WebScraperApp extends AbstractBaseScraperCommand {
     public List<ReadmeItem> parseBasket() {
         LOGGER.info("Running command basket");
         try {
-            List<Calendar> calendars = new BaloncestoHoyWebScraper().parseCalendars();
+            List<Calendar> calendars = parseAndReduce(new BaloncestoHoyWebScraper());
             return writeCalendars(BASKET, calendars);
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
+    }
+
+    private List<Calendar> parseAndReduce(ISiteWebScraper scraper) throws SiteWebScraperException {
+        return calendarReducer.reduce(scraper.parseCalendars());
     }
 
     @Override
