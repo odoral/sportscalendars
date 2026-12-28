@@ -16,31 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
-DTSTART:20261227T103000Z
-DTEND:20261227T123000Z
-SUMMARY:LaLiga FC Futures - Inter de Milan - Villarreal
-UID:8eafa5c1-ddc7-3f97-9b56-8c86780b92c2
-X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
- y</li>\n<li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermotion</li>\n<li>PPV
- : M+ LaLiga</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: L
- aLiga TV Hypermotion\n- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
-DTSTART:20261227T160000Z
-DTEND:20261227T180000Z
-SUMMARY:LaLiga FC Futures - Inter de Milan - Getafe
-UID:b140ab64-1d49-3c9c-970b-bb215a477864
-X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n
- <li>PPV: DAZN LaLiga</li>\n<li>PPV: LaLiga TV Hypermotion</li>\n<li>PPV:
-  M+ LaLiga</li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: La
- Liga TV Hypermotion\n- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
+DTSTAMP:20261228T033825Z
 DTSTART:20261228T100000Z
 DTEND:20261228T120000Z
 SUMMARY:LaLiga FC Futures - Juventus - Inter de Milan
@@ -50,7 +26,7 @@ X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
 DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
+DTSTAMP:20261228T033825Z
 DTSTART:20270103T113000Z
 DTEND:20270103T133000Z
 SUMMARY:Serie A Italia - Inter de Milan - Sassuolo
@@ -58,5 +34,14 @@ UID:1f3a8424-bc3a-3018-9c41-af7495d1251d
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: Movistar Plus+</l
  i>\n<li>PPV: Orange Fútbol 3</li></ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T033825Z
+DTSTART:20270106T194500Z
+DTEND:20270106T214500Z
+SUMMARY:Serie A Italia - Lazio - Inter de Milan
+UID:320e92e2-0e59-36b9-ac97-27bc5237e03f
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

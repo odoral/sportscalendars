@@ -16,31 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
-DTSTART:20261227T130000Z
-DTEND:20261227T150000Z
-SUMMARY:LaLiga FC Futures - Real Madrid - Borussia Dortmund
-UID:d4efe228-eb2d-3078-aea2-4a1669e3d8c6
-X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li>\n
- <li>PPV: DAZN LaLiga</li>\n<li>PPV: LaLiga TV Hypermotion</li>\n<li>PPV:
-  M+ LaLiga</li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: La
- Liga TV Hypermotion\n- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
-DTSTART:20261227T190000Z
-DTEND:20261227T210000Z
-SUMMARY:LaLiga FC Futures - Real Madrid - Tenerife
-UID:f1aa88a4-9b6d-3e48-bc9b-13e14bcb55c6
-X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
- y</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li>\n<li>PPV: LaLiga T
- V Hypermotion</li>\n<li>PPV: M+ LaLiga</li></ul></body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
- AZN LaLiga\n- PPV: LaLiga TV Hypermotion\n- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
+DTSTAMP:20261228T033825Z
 DTSTART:20261228T123000Z
 DTEND:20261228T143000Z
 SUMMARY:LaLiga FC Futures - Real Madrid - Atlético de Madrid
@@ -52,7 +28,7 @@ DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Hypermotion
  \n- PPV: M+ LaLiga
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261226T031359Z
+DTSTAMP:20261228T033825Z
 DTSTART:20270103T151500Z
 DTEND:20270103T171500Z
 SUMMARY:Liga EA Sports - Real Madrid - Getafe
@@ -61,5 +37,15 @@ X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
  s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
   1
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T033825Z
+DTSTART:20270106T200000Z
+DTEND:20270106T220000Z
+SUMMARY:Copa del Rey - C.E. Europa - Real Madrid
+UID:2d328a2e-8b51-339c-b057-26e25cff6bdf
+X-ALT-DESC:<html><body><ul><li>Open: La 1</li>\n<li>Open: TV3</li>\n<li>O
+ pen: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: La 1\n- Open: TV3\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR
