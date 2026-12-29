@@ -16,19 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261228T033825Z
-DTSTART:20261228T130000Z
-DTEND:20261228T150000Z
-SUMMARY:LaLiga FC Futures - Barcelona - Espanyol
-UID:fbba3e8d-6c9b-3eed-b702-87007b456498
-X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li>\
- n<li>PPV: LaLiga TV Hypermotion</li>\n<li>PPV: M+ LaLiga</li></ul></body
- ></html>
-DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga\n- PPV: LaLiga TV Hypermotion
- \n- PPV: M+ LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261228T033825Z
+DTSTAMP:20261229T002021Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:Liga EA Sports - Espanyol - Barcelona
@@ -36,5 +24,16 @@ UID:4db64321-8c22-3aca-a495-64a4b0557d9f
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li><
  /ul></body></html>
 DESCRIPTION:- PPV: DAZN\n- PPV: DAZN LaLiga
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T002021Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Copa del Rey - Sporting de Gijón - Barcelona
+UID:b66f434d-3c60-3f52-8061-9bb1b88cee94
+X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
+ s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
+DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
+  1
 END:VEVENT
 END:VCALENDAR
