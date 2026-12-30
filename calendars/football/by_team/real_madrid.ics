@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20250121T082933Z
+LAST-MODIFIED:20261009T235635Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,42 +16,18 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261229T191829Z
-DTSTART:20261229T110000Z
-DTEND:20261229T130000Z
-SUMMARY:LaLiga FC Futures - Juventus - Real Madrid
-UID:8eeb9300-393a-38d8-a420-4bf59eb82c60
-X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>Open: rtve Pla
- y</li>\n<li>PPV: DAZN</li>\n<li>PPV: DAZN LaLiga</li>\n<li>PPV: LaLiga T
- V Hypermotion</li>\n<li>PPV: M+ LaLiga</li>\n<li>PPV: M+ Vamos</li></ul>
- </body></html>
-DESCRIPTION:- Open: Teledeporte\n- Open: rtve Play\n- PPV: DAZN\n- PPV: D
- AZN LaLiga\n- PPV: LaLiga TV Hypermotion\n- PPV: M+ LaLiga\n- PPV: M+ Va
- mos
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261229T191829Z
-DTSTART:20261229T190000Z
-DTEND:20261229T210000Z
-SUMMARY:LaLiga FC Futures - Real Madrid - Betis
-UID:94109267-ed6b-3aac-bada-bf4dcd98e948
-X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN LaLiga
- </li></ul></body></html>
-DESCRIPTION:- Open: rtve Play\n- PPV: DAZN LaLiga
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261229T191829Z
+DTSTAMP:20261230T005952Z
 DTSTART:20270103T151500Z
 DTEND:20270103T171500Z
 SUMMARY:Liga EA Sports - Real Madrid - Getafe
 UID:5c57bfc5-e559-353d-871d-24ab47b4d11b
 X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
  s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
-DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbol
-  1
+DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbo
+ l 1
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261229T191829Z
+DTSTAMP:20261230T005952Z
 DTSTART:20270106T200000Z
 DTEND:20270106T220000Z
 SUMMARY:Copa del Rey - C.E. Europa - Real Madrid

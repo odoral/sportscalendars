@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20250121T082933Z
+LAST-MODIFIED:20261009T235635Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,13 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261216T090058Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Copa de la Reina - Logroño United - Barcelona Femenino
-UID:c1bae70b-c889-35ba-9a64-2dfe98466421
-X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li>\n<li>Open: Teledeporte
- </li>\n<li>Open: rtve Play</li></ul></body></html>
-DESCRIPTION:- Open: Esport 3\n- Open: Teledeporte\n- Open: rtve Play
+DTSTAMP:20261230T005952Z
+DTSTART:20270108T180000Z
+DTEND:20270108T200000Z
+SUMMARY:Liga F - Real Madrid Fem. - Logroño United
+UID:de94ff30-78bc-358c-b4bf-7d38b5cf4011
+X-ALT-DESC:<html><body><ul><li>Open: Teledeporte</li>\n<li>PPV: DAZN</li>
+ </ul></body></html>
+DESCRIPTION:- Open: Teledeporte\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR
