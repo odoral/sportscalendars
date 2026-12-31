@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005953Z
+DTSTAMP:20261231T004259Z
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
 SUMMARY:Primera Federación - Zamora C.F. - Real Unión
@@ -24,5 +24,17 @@ UID:d78dcd6d-078d-3f52-a621-9b8c4e6728bb
 X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
  b TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004259Z
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:Primera Federación - Real Unión - Ponferradina
+UID:9caf3066-3a7c-3142-b65e-3c34ba1177e9
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
+ ody></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
 END:VEVENT
 END:VCALENDAR

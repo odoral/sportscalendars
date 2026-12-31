@@ -16,12 +16,22 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - BAXI Ferrol - IDK Euskotren
 UID:b5edc309-7e46-3d3b-8213-d5765ee4390d
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - BAXI Ferrol
+UID:70e74cc6-5d39-300c-beb0-9ccadb9e8fbc
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 END:VCALENDAR

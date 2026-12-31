@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Casademont Zaragoza
@@ -24,5 +24,14 @@ UID:3d879d33-3c6e-3fb9-b59e-a3e356049496
 X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón
   TV</li>\n<li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Liga Femenina Endesa - Celta Zorka - Baloncesto Leganés
+UID:8d720246-151b-318d-8445-83bad3355a60
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR

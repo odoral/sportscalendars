@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20261231T004259Z
 DTSTART:20270103T150000Z
 DTEND:20270103T170000Z
 SUMMARY:Primera Federación - C.D. Coria - Racing Ferrol
@@ -24,5 +24,17 @@ UID:806c298c-06cf-3127-a3ea-dfdb9803d1fe
 X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
  b TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004259Z
+DTSTART:20270109T174500Z
+DTEND:20270109T194500Z
+SUMMARY:Primera Federación - Racing Ferrol - Real Avilés
+UID:4350c7f4-4d9f-3f40-a3e6-0fc42005e87e
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
+ ody></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
 END:VEVENT
 END:VCALENDAR

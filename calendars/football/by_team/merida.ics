@@ -16,11 +16,23 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20261231T004258Z
 DTSTART:20270103T193000Z
 DTEND:20270103T213000Z
 SUMMARY:Primera Federación - Barakaldo - Mérida
 UID:dc9132fe-1d6d-3ebc-840c-cd330a7ea964
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
+ ody></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004258Z
+DTSTART:20270109T153000Z
+DTEND:20270109T173000Z
+SUMMARY:Primera Federación - Mérida - Unionistas
+UID:c18f7305-e70a-3c6e-ac6c-480cead23ced
 X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
  <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
  ody></html>

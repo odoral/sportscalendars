@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T110000Z
 DTEND:20270103T130000Z
 SUMMARY:Liga Femenina Endesa - Ensino Lugo - Azulmarino Basket Mallorca
@@ -25,7 +25,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Valencia Basket - Spar Girona
@@ -34,7 +34,7 @@ X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos 2</li></ul></body></html>
 DESCRIPTION:- PPV: M+ Vamos 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - C.B. Jairis
@@ -44,7 +44,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
 DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Lointek Gernika - Perfumerías Avenida
@@ -53,7 +53,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - BAXI Ferrol - IDK Euskotren
@@ -62,7 +62,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Cadi La Seu - CAB Estepona
@@ -71,7 +71,7 @@ X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Baloncesto Leganés - Casademont Zaragoza
@@ -81,11 +81,57 @@ X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón
 DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- Open: Siroko TV
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20261231T004305Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Kutxabank Araski - Celta Zorka
 UID:9d0e03bd-4e06-3841-a4fe-cd183a8b9c7a
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Liga Femenina Endesa - IDK Euskotren - Ensino Lugo
+UID:13b761e4-fc02-38ab-956f-f93f8d79d682
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Liga Femenina Endesa - Perfumerías Avenida - Kutxabank Araski
+UID:d55e50e8-253d-3e1e-b4a3-a3555986b6c2
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Liga Femenina Endesa - CAB Estepona - Valencia Basket
+UID:14b4ae2f-3b92-366a-900a-ddf8f55c432a
+X-ALT-DESC:<html><body><ul><li>PPV: M+ Vamos 3</li></ul></body></html>
+DESCRIPTION:- PPV: M+ Vamos 3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Liga Femenina Endesa - Azulmarino Basket Mallorca - BAXI Ferrol
+UID:70e74cc6-5d39-300c-beb0-9ccadb9e8fbc
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
+ e</li>\n<li>Open: rtve Play</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T004305Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Liga Femenina Endesa - Celta Zorka - Baloncesto Leganés
+UID:8d720246-151b-318d-8445-83bad3355a60
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV
 END:VEVENT
