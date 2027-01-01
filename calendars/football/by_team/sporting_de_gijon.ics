@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
 SUMMARY:Liga Hypermotion - Mallorca - Sporting de Gijón
@@ -27,7 +27,7 @@ DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion\n- PPV: Orange Fút
  bol 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270107T200000Z
 DTEND:20270107T220000Z
 SUMMARY:Copa del Rey - Sporting de Gijón - Barcelona
@@ -36,5 +36,15 @@ X-ALT-DESC:<html><body><ul><li>PPV: M+ LaLiga</li>\n<li>PPV: Movistar Plu
  s+</li>\n<li>PPV: Orange Fútbol 1</li></ul></body></html>
 DESCRIPTION:- PPV: M+ LaLiga\n- PPV: Movistar Plus+\n- PPV: Orange Fútbo
  l 1
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T173000Z
+DTEND:20270110T193000Z
+SUMMARY:Liga Hypermotion - Sporting de Gijón - Córdoba
+UID:cb0bf4c9-c97f-3a6c-a94a-63b28a8cac56
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: LaLiga TV Hypermo
+ tion</li></ul></body></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: LaLiga TV Hypermotion
 END:VEVENT
 END:VCALENDAR

@@ -4,7 +4,7 @@ VERSION:2.0
 PRODID:-//Sport Events App//iCal4j 1.0//ES
 BEGIN:VTIMEZONE
 TZID:Etc/UTC
-LAST-MODIFIED:20250121T082933Z
+LAST-MODIFIED:20261009T235635Z
 TZURL:https://www.tzurl.org/zoneinfo/Etc/UTC
 X-LIC-LOCATION:Etc/UTC
 X-PROLEPTIC-TZNAME:UTC
@@ -16,13 +16,13 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261219T094307Z
-DTSTART:20261220T120000Z
-DTEND:20261220T140000Z
-SUMMARY:Copa de la Reina - Eibar Fem. - Costa Adeje Tenerife
-UID:3872eba8-0a09-3ad1-b559-b6e551498fac
-X-ALT-DESC:<html><body><ul><li>Open: Deportes TVCanaria YouTube</li>\n<li
- >Open: TV Canaria</li></ul></body></html>
-DESCRIPTION:- Open: Deportes TVCanaria YouTube\n- Open: TV Canaria
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:Liga F - Granada Fem. - Costa Adeje Tenerife
+UID:b9ecc69a-2095-3cbf-a789-229ca86402ba
+X-ALT-DESC:<html><body><ul><li>Open: rtve Play</li>\n<li>PPV: DAZN</li></
+ ul></body></html>
+DESCRIPTION:- Open: rtve Play\n- PPV: DAZN
 END:VEVENT
 END:VCALENDAR

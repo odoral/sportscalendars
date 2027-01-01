@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005959Z
+DTSTAMP:20270101T010015Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Liga Femenina Endesa - Movistar Estudiantes - C.B. Jairis
@@ -24,5 +24,14 @@ UID:277b7b73-07ec-3e01-832b-943842736261
 X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li>\n<li>Open: Teledeport
  e</li>\n<li>Open: rtve Play</li></ul></body></html>
 DESCRIPTION:- Open: Siroko TV\n- Open: Teledeporte\n- Open: rtve Play
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010015Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:Liga Femenina Endesa - C.B. Jairis - Cadi La Seu
+UID:7a5cd6a3-5a0d-3a59-a69e-003cd85f4ab6
+X-ALT-DESC:<html><body><ul><li>Open: Siroko TV</li></ul></body></html>
+DESCRIPTION:- Open: Siroko TV
 END:VEVENT
 END:VCALENDAR

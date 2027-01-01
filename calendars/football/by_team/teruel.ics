@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270103T150000Z
 DTEND:20270103T170000Z
 SUMMARY:Primera Federación - Teruel - Antequera
@@ -24,5 +24,17 @@ UID:2bcbb285-9c00-3185-b1f7-a01e493ac033
 X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
  b TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:Primera Federación - C.E. Europa - Teruel
+UID:d9a53c3f-1c2a-3b43-b004-5cd399aaf6e7
+X-ALT-DESC:<html><body><ul><li>Open: Aragón Play</li>\n<li>Open: Aragón
+  TV</li>\n<li>PPV: FanPlay TV</li>\n<li>PPV: FootballClub TV</li></ul></
+ body></html>
+DESCRIPTION:- Open: Aragón Play\n- Open: Aragón TV\n- PPV: FanPlay TV\n
+ - PPV: FootballClub TV
 END:VEVENT
 END:VCALENDAR

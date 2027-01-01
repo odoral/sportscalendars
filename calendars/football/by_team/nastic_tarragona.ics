@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270102T163000Z
 DTEND:20270102T183000Z
 SUMMARY:Primera Federación - Nàstic Tarragona - Rayo Majadahonda
@@ -24,5 +24,17 @@ UID:7adebc68-c59e-3e96-8354-9a0800787112
 X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li>\n<li>PPV: FanPlay TV</
  li>\n<li>PPV: FootballClub TV</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3\n- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+SUMMARY:Primera Federación - Jaén - Nàstic Tarragona
+UID:f3503c13-4821-3d61-a0db-92172a841c89
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
+ ody></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
 END:VEVENT
 END:VCALENDAR

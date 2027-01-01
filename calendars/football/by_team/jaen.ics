@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005952Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
 SUMMARY:Primera Federación - Sant Andreu - Jaén
@@ -26,5 +26,17 @@ X-ALT-DESC:<html><body><ul><li>Open: Esport 3</li>\n<li>PPV: DAZN</li>\n<
   Federación</li></ul></body></html>
 DESCRIPTION:- Open: Esport 3\n- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: Foot
  ballClub TV\n- PPV: Primera Federación
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+SUMMARY:Primera Federación - Jaén - Nàstic Tarragona
+UID:f3503c13-4821-3d61-a0db-92172a841c89
+X-ALT-DESC:<html><body><ul><li>PPV: DAZN</li>\n<li>PPV: FanPlay TV</li>\n
+ <li>PPV: FootballClub TV</li>\n<li>PPV: Primera Federación</li></ul></b
+ ody></html>
+DESCRIPTION:- PPV: DAZN\n- PPV: FanPlay TV\n- PPV: FootballClub TV\n- PPV
+ : Primera Federación
 END:VEVENT
 END:VCALENDAR

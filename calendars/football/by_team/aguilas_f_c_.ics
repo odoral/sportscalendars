@@ -16,7 +16,7 @@ DTSTART:16010101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261230T005953Z
+DTSTAMP:20270101T010010Z
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
 SUMMARY:Primera Federación - Águilas F.C. - At. Madrid B
@@ -24,5 +24,16 @@ UID:0466663a-354b-3a4b-8e5e-c8fb53d36866
 X-ALT-DESC:<html><body><ul><li>PPV: FanPlay TV</li>\n<li>PPV: FootballClu
  b TV</li></ul></body></html>
 DESCRIPTION:- PPV: FanPlay TV\n- PPV: FootballClub TV
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T010010Z
+DTSTART:20270110T171500Z
+DTEND:20270110T191500Z
+SUMMARY:Primera Federación - Real Murcia - Águilas F.C.
+UID:bae824e2-5641-3c74-b7f3-56a978001620
+X-ALT-DESC:<html><body><ul><li>Open: La 7 Murcia</li>\n<li>PPV: FanPlay T
+ V</li>\n<li>PPV: FootballClub TV</li></ul></body></html>
+DESCRIPTION:- Open: La 7 Murcia\n- PPV: FanPlay TV\n- PPV: FootballClub T
+ V
 END:VEVENT
 END:VCALENDAR
